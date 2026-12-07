@@ -1,0 +1,53 @@
+product_id,product_name,category,brand,unit_price,unit_cost,is_active,_ingested_at
+P0001,Wireless Earbuds,Electronics,Lumen,$86.75,30.44,0,2025-01-01 00:00:00
+P0002,Smart Watch,Electronics,Nimbus,$165.26,57.86,1,2025-01-01 00:00:00
+P0003,Bluetooth Speaker,Electronics,Brightline,$121.49,63.8,1,2025-01-01 00:00:00
+P0004,USB-C Hub,Electronics,Oakridge,116.97,62.31,TRUE,2025-01-01 00:00:00
+P0005,4K Webcam,Electronics,Polar,234.85,151.23,true,2025-01-01 00:00:00
+P0006,Mechanical Keyboard,Electronics,Kestrel,217.37,89.62,Y,2025-01-01 00:00:00
+P0007,Gaming Mouse,Electronics,Brightline,207.01,135.94,true,2025-01-01 00:00:00
+P0008,Portable SSD,ELECTRONICS,Northwind,180.17,63.41,Y,2025-01-01 00:00:00
+P0009,Noise-Cancel Headphones,Electronics,Northwind,$204.00,73.79,Y,2025-01-01 00:00:00
+P0010,E-Reader,Electronics,Lumen,311.49,198.78,0,2025-01-01 00:00:00
+P0011,Pour-Over Kettle,Home & Kitchen,Lumen,129.42,84.93,true,2025-01-01 00:00:00
+P0012, Chef Knife ,HOME & KITCHEN,Northwind,187.0,77.03,true,2025-01-01 00:00:00
+P0013,Cast Iron Pan,Home & Kitchen,Brightline,$89.93,58.48,true,2025-01-01 00:00:00
+P0014,Air Fryer,Home & Kitchen,Polar,234.64,96.02,true,2025-01-01 00:00:00
+P0015,Coffee Grinder,Home & Kitchen,Acme,$115.26,67.28,TRUE,2025-01-01 00:00:00
+P0016,Bamboo Cutting Board,Home & Kitchen,Brightline,54.8,20.03,true,2025-01-01 00:00:00
+P0017,Glass Food Containers,HOME & KITCHEN,Acme,41.19,21.14,false,2025-01-01 00:00:00
+P0018,Stand Mixer,Home & Kitchen,Kestrel,57.26,21.77,TRUE,2025-01-01 00:00:00
+P0019,Espresso Cups,Home & Kitchen,Lumen,170.21,87.0,TRUE,2025-01-01 00:00:00
+P0020,Linen Apron,Home & Kitchen,Kestrel,$89.00,42.97,1,2025-01-01 00:00:00
+P0021,Merino Tee,Apparel,Brightline,56.38,23.66,true,2025-01-01 00:00:00
+P0022,Rain Jacket,Apparel,Polar,69.31,39.83,true,2025-01-01 00:00:00
+P0023,Running Shorts,Apparel,Oakridge,36.47,20.02,Y,2025-01-01 00:00:00
+P0024,Wool Socks,Apparel,Lumen,$25.43,15.78,true,2025-01-01 00:00:00
+P0025,Denim Jacket,Apparel,Acme,90.79,46.62,true,2025-01-01 00:00:00
+P0026,Hoodie,Apparel,Brightline,$117.01,76.56,true,2025-01-01 00:00:00
+P0027,Chino Pants,APPAREL,Polar,$62.07,31.87,1,2025-01-01 00:00:00
+P0028,Beanie,Apparel,Oakridge,$134.26,69.24,1,2025-01-01 00:00:00
+P0029,Trail Shoes,Apparel,Oakridge,$16.82,11.36,false,2025-01-01 00:00:00
+P0030,Linen Shirt,Apparel,Kestrel,$172.18,84.41,0,2025-01-01 00:00:00
+P0031,Vitamin C Serum,Beauty,Oakridge,$71.75,39.38,true,2025-01-01 00:00:00
+P0032,SPF 50 Sunscreen,Beauty,Lumen,61.12,24.42,TRUE,2025-01-01 00:00:00
+P0033,Clay Mask,Beauty,Brightline,$28.19,10.66,TRUE,2025-01-01 00:00:00
+P0034,Hand Cream,Beauty,Polar,$8.33,3.38,TRUE,2025-01-01 00:00:00
+P0035,Lip Balm Set,BEAUTY,Brightline,63.7,38.04,TRUE,2025-01-01 00:00:00
+P0036,Hair Oil,Beauty,Northwind,68.17,43.42,true,2025-01-01 00:00:00
+P0037,Face Cleanser,Beauty,Polar,22.85,12.86,true,2025-01-01 00:00:00
+P0038, Night Cream ,Beauty,Polar,$69.28,39.9,1,2025-01-01 00:00:00
+P0039,Yoga Mat,Sports & Outdoors,Polar,$94.68,47.25,true,2025-01-01 00:00:00
+P0040,Resistance Bands,SPORTS & OUTDOORS,Acme,32.52,15.91,Y,2025-01-01 00:00:00
+P0041,Water Bottle,Sports & Outdoors,Nimbus,94.92,46.66,yes,2025-01-01 00:00:00
+P0042,Camping Lantern,Sports & Outdoors,Acme,10.52,6.09,1,2025-01-01 00:00:00
+P0043,Trekking Poles,Sports & Outdoors,Brightline,88.08,55.56,Y,2025-01-01 00:00:00
+P0044,Foam Roller,Sports & Outdoors,Brightline,23.63,9.75,true,2025-01-01 00:00:00
+P0045,Daypack 20L,Sports & Outdoors,Nimbus,$133.21,79.61,1,2025-01-01 00:00:00
+P0046,Jump Rope,Sports & Outdoors,Brightline,45.9,18.02,Y,2025-01-01 00:00:00
+P0047, Data Engineering Handbook ,Books,Brightline,$46.35,28.66,1,2025-01-01 00:00:00
+P0048,SQL Cookbook,Books,Acme,$30.50,11.06,1,2025-01-01 00:00:00
+P0049,Designing Dashboards,Books,Kestrel,$40.47,15.95,Y,2025-01-01 00:00:00
+P0050, The Analytics Mindset ,Books,Brightline,56.59,37.7,true,2025-01-01 00:00:00
+P0051,Python for Data,Books,Acme,19.61,11.05,yes,2025-01-01 00:00:00
+P0052,Cloud Warehousing 101,Books,Acme,32.19,18.44,Y,2025-01-01 00:00:00

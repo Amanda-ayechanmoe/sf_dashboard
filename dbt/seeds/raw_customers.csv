@@ -1,0 +1,836 @@
+customer_id,first_name,last_name,email,phone,country,city,segment,signup_date,_ingested_at
+C00590,Olivia,Patel,Olivia.Patel590@example.com,+15-446-4444,France,Lyon,consumer,2025-01-02,2025-01-02 12:42:00
+C00386,Sam,Tan,Sam.Tan386@example.com,+6-671-7347,jpn,Tokyo,consumer,2025-03-08,2025-03-08 13:56:00
+C00681,Wei,Muller,Wei.Muller681@example.com,+86-113-3134,United States,Seattle,Small Business,07/20/2025,2025-07-21 00:49:00
+C00778,Arjun,Martin,Arjun.Martin778@example.com,+54-933-7960,AU,Melbourne,Consumer,2025-05-20,2025-08-15 21:57:00
+C00394,Max,Rossi,Max.Rossi394@example.com,+5-195-5903,Singapore,Singapore,Corporate,02/09/2025,2025-02-10 01:27:00
+C00549,Sofia,Clark,Sofia.Clark549@example.com,+96-421-6638,GB,Manchester,corporate,2025-12-05,2025-12-05 05:44:00
+C00235,Olivia,Lee,Olivia.Lee235@example.com,+2-371-4435,JP,Osaka,Corporate,2025-11-26,2026-01-23 06:56:00
+C00761,Aung,Rossi,Aung.Rossi761@example.com,+97-250-2538,AU,Melbourne,small_business,2025-03-28,2025-03-28 15:31:00
+C00301,Olivia,Rossi,Olivia.Rossi301@example.com,+60-760-2198,Japan,Tokyo,CONSUMER ,2026-04-29,2026-04-30 00:37:00
+C00111,Liam,Schmidt,Liam.Schmidt111@example.com,+65-667-1333,France,Lyon,Consumer,2025-01-09,2025-01-09 12:16:00
+C00094,Yuki,Lee,Yuki.Lee94@example.com,+11-505-6083,United Kingdom,London,CONSUMER ,2025-01-18,2025-01-18 03:32:00
+C00800,Lucas,Sato,Lucas.Sato800@example.com,+5-654-6698,GB,Leeds,small_business,11/18/2025,2025-11-19 06:53:00
+C00073,Emma,Lee,Emma.Lee73@example.com,+70-997-6994,jpn,Osaka,small_business,2025-04-15,2025-04-16 06:52:00
+C00491,Olivia,Lopez,Olivia.Lopez491@example.com,+98-178-9518,Canada,Vancouver,consumer,2025-04-15,2025-04-15 16:31:00
+C00668,Zoe,Nguyen,Zoe.Nguyen668@example.com,+92-535-9754,United Kingdom,London,Small Business,2025-10-16,2025-10-17 06:52:00
+C00515,Priya,Sato,  PRIYA.SATO515@EXAMPLE.COM ,+77-366-3445,US,Seattle,consumer,29-Apr-2026,2026-04-29 04:00:00
+C00524,Ivy,Schmidt,Ivy.Schmidt524@example.com,+1-638-3958,Japan,Tokyo,consumer,2025-09-07,2025-09-07 22:06:00
+C00698,Max,Garcia,Max.Garcia698@example.com,+20-783-5940,United States,Seattle,Consumer,2025-08-15,2025-08-15 16:42:00
+C00003,Liam,Lopez,Liam.Lopez3@example.com,+94-570-9785,US,Chicago,Consumer,2026-04-26,2026-04-27 03:40:00
+C00519,Nina,Silva,  NINA.SILVA519@EXAMPLE.COM ,+49-409-7466,aus,Melbourne,consumer,23-Mar-2026,2026-03-23 18:02:00
+C00114,Grace,Brown,Grace.Brown114@example.com,+97-762-4131,Germany,Munich,small_business,2026-09-07,2026-09-08 04:41:00
+C00345,Kai,Clark,Kai.Clark345@example.com,+25-521-8161,Singapore,Singapore,consumer,2025-10-02,2025-10-02 21:24:00
+C00705,Aung,Rossi,Aung.Rossi705@example.com,+18-866-9641,jpn,Osaka,Corporate,2025-06-04,2025-06-04 11:28:00
+C00317,Yuki,Rossi,Yuki.Rossi317@example.com,+55-237-5170,Singapore,Singapore,small_business,2026-06-20,2026-06-20 20:56:00
+C00255,Ella,Patel,Ella.Patel255@example.com,+20-629-4937,US,Chicago,CONSUMER ,2025-12-29,2026-02-06 06:26:00
+C00654,Hiro,Lee,Hiro.Lee654@example.com,+90-120-7451,aus,Brisbane,small_business,05/09/2026,2026-05-09 16:04:00
+C00211,Yuki,Schmidt,Yuki.Schmidt211@example.com,+96-899-5403,deutschland,Berlin,small_business,04/03/2026,2026-04-03 11:51:00
+C00441,Grace,Silva,  GRACE.SILVA441@EXAMPLE.COM ,+7-414-2594,U.S.,Austin,small_business,2025-12-21,2025-12-22 03:52:00
+C00226,Wei,Sato,Wei.Sato226@example.com,+70-913-1319,Canada,Montreal,CONSUMER ,2026-03-12,2026-03-13 02:31:00
+C00297,Aung,Lopez,Aung.Lopez297@example.com,+97-863-1745,aus,Sydney,CONSUMER ,08/18/2025,2025-08-18 04:18:00
+C00366,Sam,Nguyen,Sam.Nguyen366@example.com,+11-898-1916,Canada,Vancouver,small_business,2025-04-02,2025-04-03 06:55:00
+C00472,Hiro,Lee,Hiro.Lee472@example.com,,fra,Lyon,Corporate,2025-09-27,2025-09-27 15:45:00
+C00205,Ethan,Lee,Ethan.Lee205@example.com,+89-127-5942,usa,Austin,Small Business,2025-10-04,2025-10-04 21:03:00
+C00166,Sam,Kim,Sam.Kim166@example.com,+8-732-8916,U.S.,Seattle,corporate,2025-01-31,2025-03-13 01:32:00
+C00250,Lucas,Tan,Lucas.Tan250@example.com,+60-617-7503,GB,Leeds,Consumer,2026-06-30,2026-06-30 16:38:00
+C00231,Ava,Garcia,Ava.Garcia231@example.com,+8-122-3420,usa,New York,small_business,2025-02-09,2025-02-09 12:04:00
+C00621,Lucas,Sato,Lucas.Sato621@example.com,+88-812-4644,deutschland,Munich,Consumer,2026-06-19,2026-07-18 02:40:00
+C00453,Lena,Garcia,Lena.Garcia453@example.com,,France,Paris,Corporate,2026-06-11,2026-06-11 16:51:00
+C00035,Omar,Kim,  OMAR.KIM35@EXAMPLE.COM ,+68-672-6198,France,Lyon,small_business,01/22/2025,2025-01-22 15:57:00
+C00023,Leo,Patel,Leo.Patel23@example.com,,deutschland,Munich,small_business,2025-03-10,2025-03-10 01:21:00
+C00419,Aung,Lee,Aung.Lee419@example.com,+18-186-3248,canada ,Vancouver,small_business,2025-01-29,2025-01-30 02:44:00
+C00767,Ava,Brown,Ava.Brown767@example.com,,Japan,Tokyo,Consumer,2025-01-23,2025-01-23 12:56:00
+C00339,Olivia,Wilson,Olivia.Wilson339@example.com,+83-504-5444,U.S.,Seattle,Small Business,2025-04-10,2025-04-10 15:26:00
+C00517,Sofia,Sato,  SOFIA.SATO517@EXAMPLE.COM ,+34-341-8388,UK,Manchester,corporate,2025-05-30,2025-05-30 15:05:00
+C00702,Kai,Kim,  KAI.KIM702@EXAMPLE.COM ,+3-471-8764,AU,Sydney,Consumer,03/03/2025,2025-03-03 12:54:00
+C00369,Liam,Khan,Liam.Khan369@example.com,,canada ,Vancouver,small_business,2025-01-06,2025-01-07 01:08:00
+C00706,Zoe,Smith,Zoe.Smith706@example.com,,usa,Austin,Consumer,2025-02-01,2025-02-01 14:43:00
+C00651,Fatima,Wilson,Fatima.Wilson651@example.com,+5-221-4946,Canada,Vancouver,CONSUMER ,2026-08-19,2026-08-19 06:41:00
+C00029,Nina,Wilson,  NINA.WILSON29@EXAMPLE.COM ,+25-360-1727,u.k.,London,corporate,09/02/2026,2026-09-02 18:43:00
+C00080,Emma,Silva,  EMMA.SILVA80@EXAMPLE.COM ,+33-917-3858,US,New York,consumer,2026-05-05,2026-05-06 02:50:00
+C00256,Chen,Lopez,Chen.Lopez256@example.com,+44-843-4643,aus,Brisbane,Small Business,2025-09-21,2025-09-22 06:42:00
+C00462,Chloe,Smith,Chloe.Smith462@example.com,+45-530-8272,US,Seattle,consumer,2026-08-19,2026-08-20 04:51:00
+C00381,Sam,Garcia,Sam.Garcia381@example.com,+53-410-8258,aus,Brisbane,Small Business,2026-02-12,2026-02-13 01:12:00
+C00747,Sofia,Garcia,Sofia.Garcia747@example.com,+6-445-1266,JP,Osaka,Consumer,05/27/2025,2025-05-27 14:46:00
+C00615,Omar,Sato,Omar.Sato615@example.com,+30-318-2734,Canada,Toronto,Corporate,2026-07-16,2026-08-18 03:42:00
+C00223,Emma,Sato,Emma.Sato223@example.com,+75-700-5240,JP,Tokyo,Consumer,2025-05-09,2025-05-09 21:28:00
+C00001,Chloe,Nguyen,Chloe.Nguyen1@example.com,+87-858-9935,US,Chicago,Consumer,2025-03-21,2025-03-21 07:14:00
+C00610,Ivy,Lopez,  IVY.LOPEZ610@EXAMPLE.COM ,+18-434-8606,Japan,Osaka,Consumer,2025-05-23,2025-05-23 22:15:00
+C00030,Ivy,Sato,Ivy.Sato30@example.com,+41-779-3041,United Kingdom,Leeds,CONSUMER ,2025-01-09,2025-01-09 11:25:00
+C00732,Max,Wilson,Max.Wilson732@example.com,+51-297-7444,US,Chicago,consumer,09-Aug-2026,2026-08-09 13:46:00
+C00012,Omar,Garcia,Omar.Garcia12@example.com,+78-533-4470,usa,Seattle,Corporate,,2025-07-10 21:23:00
+C00486,Fatima,Garcia,Fatima.Garcia486@example.com,+11-435-9088,DE,Munich,CONSUMER ,2025-05-03,2025-05-04 00:19:00
+C00198,Liam,Wong,Liam.Wong198@example.com,+51-323-8039,CA,Vancouver,CONSUMER ,2025-12-18,2025-12-18 10:21:00
+C00328,Lucas,Brown,Lucas.Brown328@example.com,,usa,Chicago,CONSUMER ,2025-11-29,2025-11-30 05:36:00
+C00619,Ivy,Clark,  IVY.CLARK619@EXAMPLE.COM ,+38-306-3484,Singapore,Singapore,Small Business,2025-10-18,2025-10-19 06:46:00
+C00748,Hiro,Martin,Hiro.Martin748@example.com,+51-405-8447,u.k.,Leeds,Consumer,09/02/2025,2025-09-02 20:06:00
+C00682,Max,Martin,Max.Martin682@example.com,,US,Austin,Small Business,2025-03-21,2025-03-21 04:02:00
+C00657,Leo,Smith,Leo.Smith657@example.com,+38-774-9750,U.S.,Austin,corporate,2025-01-05,2025-01-05 11:33:00
+C00390,Chen,Dubois,Chen.Dubois390@example.com,+85-983-3459,UK,London,consumer,2026-02-15,2026-02-15 02:26:00
+C00729,Arjun,Silva,Arjun.Silva729@example.com,+5-783-5749,France,Paris,consumer,2025-01-16,2025-01-16 18:24:00
+C00791,Sam,Tan,Sam.Tan791@example.com,+11-664-8844,usa,Seattle,Small Business,2025-01-10,2025-01-10 02:31:00
+C00475,Lena,Khan,Lena.Khan475@example.com,+89-937-2959,Germany,Hamburg,Small Business,2026-05-15,2026-05-16 04:16:00
+C00540,Wei,Smith,Wei.Smith540@example.com,+65-324-6556,U.S.,Austin,CONSUMER ,2026-01-10,2026-01-10 13:26:00
+C00402,Lena,Silva,Lena.Silva402@example.com,+91-978-6152,GB,Manchester,Corporate,2025-09-30,2025-10-01 05:15:00
+C00645,Priya,Garcia,Priya.Garcia645@example.com,+90-135-6245,Canada,Montreal,Small Business,2025-01-29,2025-01-30 04:45:00
+C00577,Aung,Clark,  AUNG.CLARK577@EXAMPLE.COM ,+56-964-7666,Canada,Toronto,Small Business,2026-07-24,2026-07-24 16:23:00
+C00153,Kai,Clark,Kai.Clark153@example.com,+49-484-2314,UK,Leeds,small_business,2026-06-05,2026-06-05 06:34:00
+C00222,Sam,Muller,Sam.Muller222@example.com,+32-196-8570,US,Austin,Consumer,2025-05-27,2025-05-28 03:49:00
+C00740,Arjun,Sato,Arjun.Sato740@example.com,+96-928-9123,France,Lyon,consumer,2025-04-26,2025-04-26 07:43:00
+C00480,Sam,Wong,Sam.Wong480@example.com,+91-411-1471,jpn,Tokyo,consumer,2025-10-02,2025-10-02 23:09:00
+C00047,Kai,Wong,Kai.Wong47@example.com,+42-286-8988,DE,Munich,small_business,2025-11-25,2025-11-25 09:56:00
+C00596,Max,Wilson,Max.Wilson596@example.com,+41-379-7264,GB,London,Corporate,2025-07-05,2025-07-05 21:04:00
+C00433,Priya,Patel,Priya.Patel433@example.com,+33-265-2212,Singapore,Singapore,Corporate,2025-12-14,2025-12-14 02:16:00
+C00267,Zoe,Garcia,Zoe.Garcia267@example.com,+37-216-2741,u.k.,London,corporate,2026-06-12,2026-06-12 09:53:00
+C00558,Aung,Garcia,  AUNG.GARCIA558@EXAMPLE.COM ,+37-320-3999,U.S.,New York,Consumer,2025-09-26,2025-09-26 03:55:00
+C00084,Noah,Dubois,Noah.Dubois84@example.com,+44-947-8430,Australia,Melbourne,Small Business,2025-02-23,2025-02-23 14:20:00
+C00054,Ella,Rossi,Ella.Rossi54@example.com,+95-201-4404,fra,Paris,CONSUMER ,2025-04-04,2025-04-04 06:15:00
+C00134,Fatima,Garcia,Fatima.Garcia134@example.com,+95-962-5902,United States,Chicago,Small Business,2025-10-13,2025-10-13 16:52:00
+C00525,Aung,Brown,Aung.Brown525@example.com,+14-957-6300,AU,Sydney,Consumer,2025-12-04,2025-12-04 23:42:00
+C00305,Ben,Smith,Ben.Smith305@example.com,+99-704-4485,JP,Osaka,corporate,10/27/2025,2025-10-27 18:30:00
+C00613,Leo,Nguyen,  LEO.NGUYEN613@EXAMPLE.COM ,,u.k.,London,consumer,2025-04-06,2025-04-06 08:12:00
+C00197,Chen,Wong,Chen.Wong197@example.com,+96-384-7046,U.S.,Chicago,CONSUMER ,2026-03-09,2026-03-10 04:49:00
+C00193,Omar,Martin,Omar.Martin193@example.com,+28-535-2677,deutschland,Hamburg,small_business,2026-02-05,2026-02-06 04:02:00
+C00737,Arjun,Smith,Arjun.Smith737@example.com,+54-484-6137,u.k.,London,consumer,2025-07-17,2025-07-18 05:11:00
+C00618,Leo,Khan,Leo.Khan618@example.com,+66-755-4808,US,Austin,Consumer,2025-01-01,2025-01-02 05:07:00
+C00523,Noah,Khan,Noah.Khan523@example.com,+64-215-3425,US,Seattle,Consumer,2025-05-01,2025-05-01 10:11:00
+C00588,Ivy,Wilson,Ivy.Wilson588@example.com,+1-471-1162,SG,Singapore,Consumer,2025-05-11,2025-05-11 05:18:00
+C00358,Arjun,Schmidt,  ARJUN.SCHMIDT358@EXAMPLE.COM ,+92-172-1214,CA,Montreal,Corporate,09/27/2025,2025-09-28 03:05:00
+C00145,Noah,Wilson,Noah.Wilson145@example.com,+95-445-5833,usa,Austin,corporate,06/29/2025,2025-06-30 05:25:00
+C00165,Nina,Martin,Nina.Martin165@example.com,+70-757-1962,US,New York,small_business,2026-01-06,2026-01-07 01:00:00
+C00352,Chen,Kim,Chen.Kim352@example.com,+77-258-7084,US,Austin,consumer,2025-01-04,2025-01-04 22:39:00
+C00516,Wei,Wong,Wei.Wong516@example.com,+35-394-9096,Japan,Tokyo,Corporate,07/22/2025,2025-07-22 20:13:00
+C00754,Emma,Kim,Emma.Kim754@example.com,+26-898-7556,FR,Paris,CONSUMER ,2025-05-17,2025-05-17 22:19:00
+C00190,Wei,Muller,Wei.Muller190@example.com,+23-668-3733,Germany,Munich,consumer,2025-08-20,2025-08-21 03:28:00
+C00344,Yuki,Clark,  YUKI.CLARK344@EXAMPLE.COM ,+18-452-5698,U.S.,New York,Small Business,04/03/2025,2025-04-04 01:30:00
+C00149,Omar,Khan,Omar.Khan149@example.com,+88-872-2341,sg,Singapore,corporate,2026-03-16,2026-03-16 03:58:00
+C00167,Sam,Clark,  SAM.CLARK167@EXAMPLE.COM ,,SG,Singapore,consumer,2026-06-22,2026-06-22 09:52:00
+C00497,Lena,Nguyen,Lena.Nguyen497@example.com,+65-930-6563,SG,Singapore,CONSUMER ,16-Jan-2025,2025-01-16 07:31:00
+C00467,Hiro,Brown,Hiro.Brown467@example.com,+74-782-3409,deutschland,Hamburg,Corporate,2025-03-28,2025-03-28 04:46:00
+C00505,Wei,Martin,Wei.Martin505@example.com,+18-341-2833,aus,Brisbane,corporate,31-May-2026,2026-05-31 17:42:00
+C00185,Arjun,Nguyen,Arjun.Nguyen185@example.com,+91-217-1370,United Kingdom,Leeds,Consumer,2025-12-17,2025-12-17 06:59:00
+C00689,Zoe,Dubois,Zoe.Dubois689@example.com,+8-740-1170,United States,Austin,Small Business,25-Jan-2025,2025-01-25 06:16:00
+C00048,Ben,Patel,Ben.Patel48@example.com,+53-600-4937,deutschland,Munich,Small Business,2025-08-06,2025-08-06 15:50:00
+C00338,Priya,Lee,Priya.Lee338@example.com,+22-755-6527,u.k.,Leeds,corporate,2025-03-26,2025-03-27 04:58:00
+C00085,Yuki,Garcia,  YUKI.GARCIA85@EXAMPLE.COM ,,Australia,Sydney,Small Business,2025-07-09,2025-07-10 02:08:00
+C00483,Aung,Lee,Aung.Lee483@example.com,+46-264-9202,usa,New York,Consumer,01/27/2026,2026-01-28 01:00:00
+C00778,Arjun,Martin,Arjun.Martin778@example.com,+54-933-7960,AU,Sydney,CONSUMER ,2025-05-20,2025-05-20 19:24:00
+C00776,Sam,Schmidt,  SAM.SCHMIDT776@EXAMPLE.COM ,+24-939-4849,United Kingdom,Leeds,Small Business,2025-01-07,2025-01-07 22:39:00
+C00089,Aung,Lee,Aung.Lee89@example.com,+48-419-6314,sg,Singapore,Consumer,2025-02-23,2025-02-24 01:39:00
+C00304,Priya,Martin,  PRIYA.MARTIN304@EXAMPLE.COM ,+11-961-5597,SG,Singapore,CONSUMER ,2025-07-17,2025-07-17 21:04:00
+C00236,Wei,Khan,Wei.Khan236@example.com,+74-766-4695,JP,Osaka,Consumer,2025-04-28,2025-04-28 02:18:00
+C00178,Hiro,Silva,Hiro.Silva178@example.com,+84-708-3230,United Kingdom,Manchester,corporate,09-May-2026,2026-05-09 07:30:00
+C00509,Zoe,Martin,Zoe.Martin509@example.com,+57-497-1128,Japan,Osaka,CONSUMER ,2025-12-08,2025-12-09 03:48:00
+C00440,Aung,Tan,Aung.Tan440@example.com,+28-926-9570,U.S.,Austin,Corporate,2025-04-21,2025-07-18 01:30:00
+C00537,Emma,Wong,Emma.Wong537@example.com,+26-401-7418,FR,Lyon,Consumer,2025-07-07,2025-07-08 04:45:00
+C00662,Aung,Nguyen,Aung.Nguyen662@example.com,+16-279-9625,United Kingdom,Leeds,small_business,08/18/2026,2026-08-18 04:33:00
+C00041,Ava,Wong,Ava.Wong41@example.com,+54-358-2341,U.S.,New York,Small Business,2026-02-09,2026-02-09 12:14:00
+C00058,Kai,Patel,Kai.Patel58@example.com,+57-384-3973,canada ,Vancouver,Small Business,02/10/2026,2026-02-10 03:30:00
+C00473,Grace,Garcia,Grace.Garcia473@example.com,+39-954-5979,U.S.,Chicago,consumer,2026-04-12,2026-04-12 01:09:00
+C00320,Sofia,Rossi,Sofia.Rossi320@example.com,+85-221-4764,U.S.,Austin,Consumer,2025-12-24,2025-12-24 13:50:00
+C00347,Noah,Wong,Noah.Wong347@example.com,+3-255-1813,canada ,Toronto,consumer,19-Mar-2025,2025-03-19 10:17:00
+C00487,Sam,Wong,Sam.Wong487@example.com,+9-961-8793,United States,Austin,Consumer,,2025-05-29 16:43:00
+C00066,Ella,Wong,  ELLA.WONG66@EXAMPLE.COM ,+84-258-2225,U.S.,Seattle,CONSUMER ,2026-06-23,2026-06-23 13:41:00
+C00484,Zoe,Sato,Zoe.Sato484@example.com,,fra,Paris,consumer,02/07/2025,2025-02-08 04:45:00
+C00503,Lucas,Nguyen,Lucas.Nguyen503@example.com,+63-673-8145,U.S.,New York,consumer,2025-01-03,2025-01-03 05:01:00
+C00199,Emma,Rossi,Emma.Rossi199@example.com,+6-201-8529,JP,Tokyo,small_business,2026-03-04,2026-03-04 15:00:00
+C00735,Chloe,Kim,Chloe.Kim735@example.com,+49-888-5267,US,Seattle,Consumer,19-Aug-2025,2025-08-19 21:01:00
+C00485,Zoe,Rossi,  ZOE.ROSSI485@EXAMPLE.COM ,+49-534-4510,usa,Chicago,Consumer,2025-11-29,2025-11-29 11:07:00
+C00686,Kai,Schmidt,Kai.Schmidt686@example.com,+24-103-3621,UK,Leeds,Small Business,2026-02-24,2026-02-25 06:50:00
+C00763,Ethan,Schmidt,Ethan.Schmidt763@example.com,+85-245-6852,Australia,Sydney,consumer,2025-01-02,2025-01-02 23:27:00
+C00495,Lena,Smith,Lena.Smith495@example.com,+46-521-6755,SG,Singapore,consumer,2025-10-22,2025-10-22 10:37:00
+C00448,Ben,Wong,Ben.Wong448@example.com,+4-596-9436,US,New York,consumer,2026-01-22,2026-01-22 19:37:00
+C00327,Priya,Rossi,Priya.Rossi327@example.com,+29-793-4767,Japan,Osaka,CONSUMER ,2025-07-14,2025-07-14 01:44:00
+C00573,Yuki,Lopez,Yuki.Lopez573@example.com,,U.S.,Seattle,consumer,2026-02-14,2026-02-14 08:47:00
+C00188,Leo,Khan,Leo.Khan188@example.com,+76-216-6700,Germany,Munich,corporate,2025-11-02,2025-11-02 22:45:00
+C00138,Hiro,Muller,Hiro.Muller138@example.com,+93-797-5331,u.k.,London,consumer,2025-08-17,2025-08-17 10:14:00
+C00296,Mia,Lee,Mia.Lee296@example.com,,usa,Seattle,Corporate,2025-02-09,2025-02-09 21:25:00
+C00496,Zoe,Lee,Zoe.Lee496@example.com,+5-571-7921,jpn,Osaka,CONSUMER ,2025-01-20,2025-01-20 16:37:00
+C00744,Aung,Wilson,Aung.Wilson744@example.com,+42-338-2085,Australia,Melbourne,corporate,2026-01-03,2026-01-03 07:06:00
+C00152,Aung,Sato,Aung.Sato152@example.com,,CA,Toronto,Corporate,2025-01-05,2025-01-05 14:11:00
+C00151,Nina,Tan,Nina.Tan151@example.com,,u.k.,Leeds,small_business,2025-08-04,2025-08-04 01:25:00
+C00248,Ella,Kim,Ella.Kim248@example.com,+35-846-7828,US,Austin,Corporate,2026-08-23,2026-08-24 03:26:00
+C00335,Olivia,Clark,Olivia.Clark335@example.com,+93-423-8972,Germany,Munich,corporate,09/14/2026,2026-09-14 02:25:00
+C00585,Lena,Dubois,Lena.Dubois585@example.com,+48-108-9481,sg,Singapore,Consumer,2025-01-30,2025-01-31 03:53:00
+C00052,Aung,Rossi,Aung.Rossi52@example.com,+33-982-8827,US,New York,Corporate,2025-07-12,2025-07-12 19:40:00
+C00043,Priya,Patel,Priya.Patel43@example.com,+15-896-3683,Singapore,Singapore,corporate,2025-02-05,2025-02-05 10:36:00
+C00217,Chloe,Smith,Chloe.Smith217@example.com,+94-414-2703,FR,Paris,Corporate,2025-01-01,2025-01-01 02:09:00
+C00642,Chloe,Dubois,Chloe.Dubois642@example.com,+38-189-2824,FR,Lyon,Small Business,2025-06-16,2025-06-16 07:47:00
+C00575,Chloe,Lopez,Chloe.Lopez575@example.com,+25-775-3875,US,Austin,Small Business,2025-03-22,2025-03-22 09:59:00
+C00036,Ella,Khan,Ella.Khan36@example.com,+67-596-4919,United Kingdom,Manchester,Consumer,2026-02-01,2026-02-01 08:17:00
+C00534,Noah,Clark,  NOAH.CLARK534@EXAMPLE.COM ,+62-571-7637,deutschland,Hamburg,corporate,2025-01-01,2025-01-01 10:39:00
+C00323,Fatima,Brown,Fatima.Brown323@example.com,+79-273-1590,United States,Austin,Small Business,2026-02-28,2026-02-28 06:05:00
+C00291,Arjun,Rossi,Arjun.Rossi291@example.com,+24-633-2117,deutschland,Berlin,Corporate,2025-01-10,2025-01-10 13:05:00
+C00760,Ben,Wong,Ben.Wong760@example.com,+23-370-2261,usa,Austin,Corporate,2025-01-01,2025-01-20 02:52:00
+C00117,Priya,Tan,Priya.Tan117@example.com,+82-910-1939,AU,Brisbane,Small Business,2026-06-24,2026-06-24 17:51:00
+C00090,Liam,Patel,Liam.Patel90@example.com,+28-873-9394,GB,Manchester,Corporate,2025-06-08,2025-06-08 22:43:00
+C00492,Omar,Wilson,  OMAR.WILSON492@EXAMPLE.COM ,+56-221-7285,Singapore,Singapore,small_business,2025-08-22,2025-08-22 15:02:00
+C00325,Yuki,Patel,Yuki.Patel325@example.com,+1-367-3867,U.S.,New York,corporate,2026-08-12,2026-08-12 10:21:00
+C00278,Hiro,Martin,Hiro.Martin278@example.com,+99-734-8751,jpn,Osaka,Small Business,2026-03-29,2026-03-29 04:48:00
+C00243,Mia,Schmidt,Mia.Schmidt243@example.com,+19-223-8357,CA,Toronto,consumer,08/06/2025,2025-08-06 05:02:00
+C00299,Sofia,Garcia,Sofia.Garcia299@example.com,+83-482-1182,usa,New York,Consumer,2026-06-01,2026-06-01 20:25:00
+C00388,Olivia,Rossi,  OLIVIA.ROSSI388@EXAMPLE.COM ,+58-125-3930,France,Paris,Corporate,2025-12-17,2025-12-17 11:44:00
+C00677,Ivy,Schmidt,  IVY.SCHMIDT677@EXAMPLE.COM ,+90-353-8031,usa,Chicago,Small Business,2025-03-24,2025-03-24 04:44:00
+C00315,Grace,Schmidt,Grace.Schmidt315@example.com,+79-714-1639,aus,Brisbane,small_business,2026-04-07,2026-04-07 16:42:00
+C00133,Kai,Garcia,Kai.Garcia133@example.com,,usa,Seattle,small_business,2025-08-01,2025-08-01 15:09:00
+C00382,Olivia,Smith,Olivia.Smith382@example.com,+30-710-4804,SG,Singapore,CONSUMER ,2025-10-13,2025-10-14 01:30:00
+C00693,Chen,Nguyen,Chen.Nguyen693@example.com,,AU,Melbourne,Corporate,2025-01-27,2025-01-28 03:00:00
+C00494,Ethan,Khan,Ethan.Khan494@example.com,+37-428-2006,CA,Montreal,Consumer,2025-05-12,2025-05-12 12:22:00
+C00393,Mia,Rossi,Mia.Rossi393@example.com,,Japan,Tokyo,consumer,2025-04-01,2025-04-01 20:42:00
+C00400,Arjun,Tan,Arjun.Tan400@example.com,+69-443-8577,Canada,Montreal,Consumer,07/14/2025,2025-07-14 10:36:00
+C00692,Ivy,Muller,Ivy.Muller692@example.com,+51-803-4077,CA,Toronto,Consumer,2025-01-02,2025-01-02 15:58:00
+C00756,Omar,Lee,Omar.Lee756@example.com,+43-154-8230,United Kingdom,Manchester,Consumer,2025-02-22,2025-02-22 13:46:00
+C00130,Kai,Muller,Kai.Muller130@example.com,+3-192-7442,deutschland,Munich,consumer,2025-08-05,2025-08-05 12:03:00
+C00171,Zoe,Lopez,Zoe.Lopez171@example.com,+50-793-9856,France,Lyon,small_business,2025-04-01,2025-04-02 02:44:00
+C00594,Zoe,Khan,Zoe.Khan594@example.com,+75-765-1599,AU,Sydney,consumer,2025-07-22,2025-07-22 08:25:00
+C00566,Kai,Schmidt,  KAI.SCHMIDT566@EXAMPLE.COM ,+53-167-8932,GB,Manchester,Small Business,2025-01-20,2025-01-21 05:01:00
+C00069,Lena,Muller,Lena.Muller69@example.com,+31-609-3344,usa,Chicago,Small Business,2025-01-11,2025-01-11 09:42:00
+C00136,Kai,Lopez,  KAI.LOPEZ136@EXAMPLE.COM ,+15-295-1310,U.S.,Seattle,Corporate,2025-12-05,2025-12-05 23:13:00
+C00455,Aung,Khan,Aung.Khan455@example.com,+75-124-8452,Australia,Sydney,small_business,2025-02-03,2025-02-03 06:50:00
+C00750,Zoe,Silva,Zoe.Silva750@example.com,+75-571-2964,SG,Singapore,small_business,2025-05-13,2025-05-13 19:56:00
+C00760,Ben,Wong,Ben.Wong760@example.com,+23-370-2261,usa,New York,corporate,2025-01-01,2025-01-01 16:37:00
+C00371,Noah,Clark,Noah.Clark371@example.com,+4-888-5994,UK,Manchester,corporate,04/26/2025,2025-04-27 02:28:00
+C00555,Mia,Clark,Mia.Clark555@example.com,+68-512-9502,Japan,Osaka,corporate,2025-07-10,2025-07-10 14:28:00
+C00233,Max,Martin,Max.Martin233@example.com,+89-401-3086,usa,New York,Small Business,26-Sep-2025,2025-09-26 13:54:00
+C00376,Fatima,Nguyen,Fatima.Nguyen376@example.com,,JP,Osaka,corporate,07/16/2025,2025-07-16 01:02:00
+C00659,Lena,Martin,Lena.Martin659@example.com,+34-490-3675,U.S.,Chicago,Consumer,13-Jan-2026,2026-01-13 22:27:00
+C00385,Chen,Tan,Chen.Tan385@example.com,+96-685-9784,canada ,Montreal,Small Business,2026-04-05,2026-04-05 17:06:00
+C00378,Sam,Smith,Sam.Smith378@example.com,+51-772-3248,FR,Lyon,corporate,30-Jul-2026,2026-07-30 20:55:00
+C00269,Lena,Khan,Lena.Khan269@example.com,+13-362-4787,U.S.,Seattle,CONSUMER ,2025-01-14,2025-01-14 04:52:00
+C00722,Olivia,Lee,  OLIVIA.LEE722@EXAMPLE.COM ,+58-992-7876,usa,Seattle,consumer,03/20/2025,2025-03-20 03:57:00
+C00260,Ava,Wilson,Ava.Wilson260@example.com,+41-983-3954,GB,Manchester,CONSUMER ,2025-09-12,2025-09-12 06:20:00
+C00391,Ivy,Wong,Ivy.Wong391@example.com,+1-737-5146,US,Chicago,consumer,02/10/2025,2025-03-14 19:42:00
+C00553,Noah,Wong,Noah.Wong553@example.com,+96-695-9737,usa,Seattle,CONSUMER ,2026-01-19,2026-01-20 02:52:00
+C00728,Olivia,Dubois,Olivia.Dubois728@example.com,+82-390-2625,GB,London,Consumer,2025-03-25,2025-03-25 20:59:00
+C00406,Hiro,Sato,Hiro.Sato406@example.com,+16-379-3446,usa,Seattle,Consumer,2025-03-22,2025-03-22 20:35:00
+C00125,Yuki,Schmidt,Yuki.Schmidt125@example.com,+71-381-3050,jpn,Osaka,corporate,2026-04-24,2026-04-24 17:41:00
+C00707,Priya,Dubois,Priya.Dubois707@example.com,+30-533-3569,Australia,Sydney,corporate,2025-03-13,2025-03-13 05:47:00
+C00786,Lena,Dubois,Lena.Dubois786@example.com,+94-757-9653,Japan,Tokyo,small_business,2025-04-22,2025-04-23 03:30:00
+C00674,Ella,Sato,  ELLA.SATO674@EXAMPLE.COM ,+43-132-3626,usa,Chicago,Small Business,,2025-03-25 04:26:00
+C00630,Omar,Lopez,Omar.Lopez630@example.com,+12-211-6642,CA,Vancouver,Small Business,2026-01-17,2026-01-18 00:25:00
+C00528,Chloe,Garcia,Chloe.Garcia528@example.com,+40-801-3151,United States,New York,small_business,2025-07-20,2025-07-20 07:31:00
+C00334,Emma,Rossi,Emma.Rossi334@example.com,+72-542-7240,AU,Sydney,small_business,27-Mar-2026,2026-03-27 05:30:00
+C00387,Sam,Brown,Sam.Brown387@example.com,,UK,Manchester,small_business,2025-06-07,2025-06-07 03:46:00
+C00261,Aung,Wong,Aung.Wong261@example.com,+63-904-2442,usa,Chicago,Small Business,2026-02-09,2026-02-09 14:30:00
+C00709,Nina,Martin,  NINA.MARTIN709@EXAMPLE.COM ,,canada ,Vancouver,Consumer,2025-02-15,2025-02-15 06:34:00
+C00701,Chloe,Wilson,Chloe.Wilson701@example.com,+71-609-9826,U.S.,Austin,Corporate,2026-07-25,2026-07-25 23:26:00
+C00628,Wei,Kim,Wei.Kim628@example.com,+87-128-3422,United States,Chicago,Small Business,2025-01-03,2025-01-03 08:38:00
+C00790,Ben,Tan,Ben.Tan790@example.com,+85-999-2021,usa,Chicago,Consumer,08/27/2025,2025-08-27 19:57:00
+C00147,Ivy,Rossi,Ivy.Rossi147@example.com,,US,Chicago,CONSUMER ,2025-11-13,2025-11-13 22:32:00
+C00132,Omar,Sato,Omar.Sato132@example.com,+71-386-2946,UK,London,Corporate,2025-03-27,2025-03-27 11:35:00
+C00204,Chloe,Garcia,Chloe.Garcia204@example.com,+13-243-3017,fra,Lyon,CONSUMER ,16-Oct-2025,2025-10-16 11:50:00
+C00182,Zoe,Clark,Zoe.Clark182@example.com,+69-708-2392,DE,Berlin,Small Business,2026-03-06,2026-03-06 06:41:00
+C00789,Grace,Silva,  GRACE.SILVA789@EXAMPLE.COM ,+15-696-8716,Germany,Hamburg,Consumer,2025-05-24,2025-05-24 14:16:00
+C00006,Grace,Dubois,Grace.Dubois6@example.com,,US,Seattle,Corporate,2025-04-14,2025-04-14 07:58:00
+C00650,Lena,Nguyen,  LENA.NGUYEN650@EXAMPLE.COM ,+55-795-3756,AU,Sydney,CONSUMER ,07-Sep-2026,2026-09-07 06:03:00
+C00622,Emma,Sato,Emma.Sato622@example.com,+27-341-9313,US,Chicago,Small Business,2025-02-08,2025-02-08 06:46:00
+C00187,Ben,Sato,  BEN.SATO187@EXAMPLE.COM ,+36-870-2025,GB,Leeds,consumer,2025-06-11,2025-06-11 07:29:00
+C00772,Emma,Silva,Emma.Silva772@example.com,+80-656-5806,JP,Osaka,consumer,2026-03-03,2026-03-03 01:29:00
+C00570,Ethan,Clark,Ethan.Clark570@example.com,+44-750-5282,U.S.,Seattle,consumer,2025-07-29,2025-07-29 11:21:00
+C00774,Ivy,Rossi,  IVY.ROSSI774@EXAMPLE.COM ,+19-675-9115,AU,Sydney,Small Business,2026-01-21,2026-01-21 05:19:00
+C00690,Omar,Rossi,Omar.Rossi690@example.com,+81-749-4377,U.S.,Austin,CONSUMER ,2026-01-27,2026-01-27 19:40:00
+C00432,Zoe,Nguyen,Zoe.Nguyen432@example.com,+83-679-4027,US,Austin,CONSUMER ,2025-10-07,2025-10-07 22:59:00
+C00247,Chen,Wilson,Chen.Wilson247@example.com,+48-120-6535,Australia,Melbourne,CONSUMER ,01/06/2025,2025-01-07 04:44:00
+C00636,Ivy,Garcia,Ivy.Garcia636@example.com,+97-934-5072,United States,Chicago,corporate,2025-01-22,2025-01-23 04:30:00
+C00336,Olivia,Tan,Olivia.Tan336@example.com,,United States,Seattle,CONSUMER ,2025-03-11,2025-03-11 18:59:00
+C00492,Omar,Wilson,  OMAR.WILSON492@EXAMPLE.COM ,+56-221-7285,Singapore,Singapore,Small Business,2025-08-22,2025-09-17 16:27:00
+C00482,Lena,Tan,  LENA.TAN482@EXAMPLE.COM ,+2-872-2581,GB,Leeds,consumer,2026-06-21,2026-06-21 07:11:00
+C00287,Ivy,Dubois,Ivy.Dubois287@example.com,+90-394-1769,Japan,Osaka,Corporate,24-Jan-2026,2026-01-24 22:20:00
+C00633,Ella,Muller,  ELLA.MULLER633@EXAMPLE.COM ,,US,Seattle,small_business,2025-01-13,2025-01-18 22:37:00
+C00098,Fatima,Lopez,Fatima.Lopez98@example.com,+58-929-4084,United Kingdom,Leeds,Corporate,2025-09-01,2025-09-01 02:28:00
+C00616,Sam,Patel,  SAM.PATEL616@EXAMPLE.COM ,+39-885-9185,CA,Montreal,corporate,2025-05-07,2025-05-08 06:54:00
+C00092,Aung,Khan,Aung.Khan92@example.com,+65-672-6802,SG,Singapore,small_business,2025-02-08,2025-02-08 14:01:00
+C00526,Chloe,Patel,Chloe.Patel526@example.com,+58-432-3118,CA,Toronto,small_business,2025-01-01,2025-01-01 11:51:00
+C00673,Arjun,Lopez,Arjun.Lopez673@example.com,+35-211-8185,u.k.,London,consumer,2025-05-05,2025-05-05 14:00:00
+C00306,Emma,Martin,Emma.Martin306@example.com,+18-575-9210,GB,Manchester,CONSUMER ,2026-06-05,2026-06-05 22:15:00
+C00564,Liam,Nguyen,Liam.Nguyen564@example.com,+99-191-3526,France,Lyon,Small Business,2025-08-23,2025-08-23 20:20:00
+C00067,Hiro,Dubois,Hiro.Dubois67@example.com,+70-136-2121,UK,Leeds,Small Business,04/10/2025,2025-04-10 08:47:00
+C00009,Omar,Smith,Omar.Smith9@example.com,+99-756-6573,AU,Melbourne,Corporate,2025-01-20,2025-01-20 01:46:00
+C00061,Ava,Patel,Ava.Patel61@example.com,+16-129-4920,deutschland,Berlin,CONSUMER ,2026-07-09,2026-07-09 18:26:00
+C00168,Nina,Lopez,Nina.Lopez168@example.com,+90-331-5914,US,New York,Consumer,2026-08-09,2026-08-09 13:35:00
+C00189,Grace,Silva,Grace.Silva189@example.com,+15-287-7116,canada ,Toronto,corporate,2025-11-28,2025-11-28 20:08:00
+C00408,Emma,Smith,  EMMA.SMITH408@EXAMPLE.COM ,,Germany,Munich,consumer,2025-11-30,2025-12-01 05:37:00
+C00700,Lena,Clark,  LENA.CLARK700@EXAMPLE.COM ,+24-885-7308,France,Lyon,Corporate,2025-03-22,2025-03-22 23:26:00
+C00635,Hiro,Kim,Hiro.Kim635@example.com,,France,Lyon,small_business,2025-11-22,2025-11-22 15:55:00
+C00459,Zoe,Sato,Zoe.Sato459@example.com,+65-796-7929,Singapore,Singapore,Consumer,2026-02-08,2026-02-08 15:31:00
+C00379,Lucas,Clark,Lucas.Clark379@example.com,+43-559-9883,usa,Austin,Small Business,2025-01-31,2025-01-31 18:43:00
+C00589,Chloe,Rossi,Chloe.Rossi589@example.com,+37-278-4587,France,Paris,CONSUMER ,05/02/2025,2025-05-02 08:11:00
+C00022,Nina,Schmidt,Nina.Schmidt22@example.com,+18-370-2891,US,Austin,CONSUMER ,2026-03-29,2026-03-29 07:45:00
+C00293,Chloe,Silva,  CHLOE.SILVA293@EXAMPLE.COM ,+49-915-2857,France,Lyon,corporate,2025-03-07,2025-03-07 01:58:00
+C00319,Ethan,Patel,Ethan.Patel319@example.com,+88-506-4337,Japan,Osaka,consumer,2025-06-08,2025-06-08 18:30:00
+C00749,Hiro,Clark,Hiro.Clark749@example.com,+69-105-1860,United States,New York,Consumer,2025-01-13,2025-01-13 10:04:00
+C00625,Omar,Garcia,Omar.Garcia625@example.com,+37-484-8878,DE,Munich,consumer,2025-02-08,2025-02-08 07:09:00
+C00276,Ethan,Tan,Ethan.Tan276@example.com,+11-570-8277,deutschland,Munich,Consumer,08/29/2025,2025-08-29 15:20:00
+C00396,Fatima,Lee,Fatima.Lee396@example.com,+37-537-6185,Germany,Hamburg,corporate,,2025-12-11 12:59:00
+C00007,Ben,Wilson,Ben.Wilson7@example.com,+19-371-3287,usa,Seattle,Small Business,2025-07-25,2025-07-26 05:37:00
+C00796,Omar,Sato,Omar.Sato796@example.com,+29-554-5959,Germany,Hamburg,CONSUMER ,01/18/2026,2026-01-18 08:33:00
+C00428,Olivia,Wong,Olivia.Wong428@example.com,+69-339-7222,u.k.,Manchester,Corporate,2025-04-02,2025-05-17 17:43:00
+C00203,Hiro,Martin,Hiro.Martin203@example.com,+18-756-3340,JP,Tokyo,corporate,2025-01-27,2025-01-27 15:22:00
+C00730,Ella,Khan,Ella.Khan730@example.com,+83-820-7484,FR,Lyon,small_business,2025-04-27,2025-04-27 10:17:00
+C00183,Lena,Lopez,Lena.Lopez183@example.com,+13-364-4637,fra,Paris,Corporate,2025-04-17,2025-04-17 15:49:00
+C00078,Ella,Martin,Ella.Martin78@example.com,+46-162-7523,United States,Austin,Consumer,08-Dec-2025,2025-12-09 03:29:00
+C00660,Emma,Dubois,Emma.Dubois660@example.com,+83-297-7097,usa,Chicago,small_business,2025-10-26,2025-10-27 02:27:00
+C00704,Ivy,Smith,  IVY.SMITH704@EXAMPLE.COM ,+75-175-8812,aus,Sydney,Consumer,2025-06-08,2025-06-08 05:05:00
+C00571,Max,Wilson,Max.Wilson571@example.com,,U.S.,New York,Consumer,2025-12-13,2025-12-13 14:35:00
+C00265,Noah,Martin,Noah.Martin265@example.com,+99-647-1796,aus,Sydney,Small Business,2026-03-07,2026-03-08 03:01:00
+C00421,Ethan,Clark,  ETHAN.CLARK421@EXAMPLE.COM ,,France,Lyon,Consumer,2025-09-17,2025-09-17 23:05:00
+C00632,Arjun,Muller,Arjun.Muller632@example.com,+26-160-3993,DE,Munich,small_business,2025-01-19,2025-01-19 21:58:00
+C00283,Ethan,Lopez,Ethan.Lopez283@example.com,+53-716-9393,France,Lyon,Small Business,2026-08-20,2026-08-20 18:40:00
+C00177,Emma,Lee,Emma.Lee177@example.com,+47-357-5040,U.S.,Austin,Corporate,2025-03-21,2025-03-21 10:00:00
+C00103,Emma,Garcia,  EMMA.GARCIA103@EXAMPLE.COM ,+95-639-1618,United States,Austin,corporate,2026-04-23,2026-04-23 06:11:00
+C00691,Kai,Lopez,Kai.Lopez691@example.com,+62-195-9125,usa,Chicago,consumer,03/02/2025,2025-03-02 06:12:00
+C00663,Lena,Brown,Lena.Brown663@example.com,+97-498-3960,Germany,Hamburg,Small Business,09-Oct-2025,2025-10-09 18:35:00
+C00032,Chloe,Wilson,Chloe.Wilson32@example.com,+95-273-2389,United Kingdom,Leeds,Small Business,2025-06-19,2025-06-19 11:05:00
+C00723,Hiro,Brown,Hiro.Brown723@example.com,+89-902-3632,U.S.,Seattle,Small Business,2025-04-27,2025-04-28 03:00:00
+C00521,Sam,Patel,Sam.Patel521@example.com,+79-949-5321,sg,Singapore,Corporate,07/08/2026,2026-07-08 11:47:00
+C00556,Arjun,Clark,  ARJUN.CLARK556@EXAMPLE.COM ,+17-821-9408,jpn,Tokyo,Small Business,2025-01-29,2025-01-29 16:02:00
+C00624,Max,Clark,Max.Clark624@example.com,,Singapore,Singapore,small_business,2026-03-31,2026-04-01 06:58:00
+C00356,Kai,Silva,Kai.Silva356@example.com,+50-294-9586,U.S.,Austin,corporate,2026-01-06,2026-01-06 14:41:00
+C00665,Yuki,Kim,Yuki.Kim665@example.com,+46-917-8678,aus,Melbourne,CONSUMER ,05-Jun-2025,2025-06-05 17:45:00
+C00011,Aung,Silva,Aung.Silva11@example.com,+40-345-1949,usa,New York,Consumer,2025-01-02,2025-01-03 03:04:00
+C00465,Olivia,Garcia,Olivia.Garcia465@example.com,+57-366-7056,usa,Austin,corporate,2025-01-21,2025-01-21 22:20:00
+C00064,Lena,Khan,Lena.Khan64@example.com,+98-656-7180,Japan,Osaka,small_business,2025-06-22,2025-06-22 23:15:00
+C00161,Arjun,Sato,Arjun.Sato161@example.com,,JP,Tokyo,Small Business,,2025-04-18 16:58:00
+C00444,Emma,Nguyen,Emma.Nguyen444@example.com,+63-182-1104,SG,Singapore,Consumer,2025-10-28,2025-10-28 19:56:00
+C00476,Mia,Garcia,  MIA.GARCIA476@EXAMPLE.COM ,+35-469-7873,United States,New York,CONSUMER ,2026-05-24,2026-05-24 21:59:00
+C00262,Mia,Dubois,  MIA.DUBOIS262@EXAMPLE.COM ,+68-295-1293,US,Austin,consumer,2025-05-10,2025-05-10 12:19:00
+C00529,Chen,Khan,  CHEN.KHAN529@EXAMPLE.COM ,+48-728-4053,U.S.,Chicago,Consumer,2025-10-04,2025-10-04 11:29:00
+C00581,Mia,Tan,Mia.Tan581@example.com,+8-921-8240,GB,Manchester,corporate,2026-06-04,2026-06-04 03:06:00
+C00425,Aung,Brown,  AUNG.BROWN425@EXAMPLE.COM ,+33-235-5603,Germany,Munich,Consumer,2025-01-23,2025-01-23 20:11:00
+C00307,Nina,Silva,  NINA.SILVA307@EXAMPLE.COM ,+73-679-3395,aus,Brisbane,Corporate,05-Feb-2026,2026-02-05 02:14:00
+C00629,Leo,Muller,Leo.Muller629@example.com,+51-823-2316,usa,Chicago,consumer,02/17/2026,2026-02-17 09:44:00
+C00150,Mia,Dubois,Mia.Dubois150@example.com,+67-552-2904,jpn,Tokyo,Small Business,2025-02-18,2025-02-18 03:57:00
+C00024,Chloe,Patel,Chloe.Patel24@example.com,+15-177-3442,US,Seattle,corporate,2025-06-19,2025-06-19 14:08:00
+C00166,Sam,Kim,Sam.Kim166@example.com,+8-732-8916,U.S.,New York,Consumer,2025-01-31,2025-01-31 14:00:00
+C00757,Ava,Brown,Ava.Brown757@example.com,+67-543-2788,US,Seattle,consumer,2025-02-09,2025-02-22 18:06:00
+C00634,Nina,Tan,  NINA.TAN634@EXAMPLE.COM ,+98-372-8961,U.S.,Seattle,corporate,2025-08-10,2025-08-10 12:43:00
+C00341,Mia,Smith,Mia.Smith341@example.com,+80-259-2381,sg,Singapore,CONSUMER ,2025-08-11,2025-08-12 00:18:00
+C00027,Priya,Martin,Priya.Martin27@example.com,,usa,Chicago,CONSUMER ,2026-03-10,2026-03-10 03:49:00
+C00303,Lena,Martin,Lena.Martin303@example.com,+29-829-8145,Singapore,Singapore,consumer,2026-08-08,2026-08-08 11:56:00
+C00196,Grace,Tan,  GRACE.TAN196@EXAMPLE.COM ,+32-249-6277,FR,Lyon,Corporate,2026-05-13,2026-05-13 21:17:00
+C00398,Ella,Sato,Ella.Sato398@example.com,+72-925-4478,SG,Singapore,Small Business,2026-09-17,2026-09-18 02:04:00
+C00218,Liam,Tan,Liam.Tan218@example.com,+48-569-2391,fra,Paris,corporate,2026-06-10,2026-06-11 03:25:00
+C00424,Mia,Silva,Mia.Silva424@example.com,,Singapore,Singapore,corporate,2026-01-11,2026-01-11 10:51:00
+C00353,Kai,Tan,Kai.Tan353@example.com,+17-599-4812,United States,Seattle,small_business,11/06/2025,2025-11-07 00:12:00
+C00401,Hiro,Dubois,Hiro.Dubois401@example.com,+46-167-3446,Germany,Berlin,CONSUMER ,,2025-02-20 21:34:00
+C00127,Lena,Clark,Lena.Clark127@example.com,+83-409-8912,CA,Montreal,Corporate,2025-01-03,2025-01-03 03:44:00
+C00158,Yuki,Lopez,Yuki.Lopez158@example.com,+49-288-9813,Singapore,Singapore,small_business,2025-04-11,2025-04-12 04:45:00
+C00764,Ivy,Lee,Ivy.Lee764@example.com,+81-795-9927,U.S.,Austin,CONSUMER ,08/04/2026,2026-08-04 12:56:00
+C00652,Kai,Lee,Kai.Lee652@example.com,+84-555-7018,SG,Singapore,Consumer,2026-05-11,2026-05-11 16:41:00
+C00201,Chloe,Brown,Chloe.Brown201@example.com,,AU,Sydney,consumer,2026-02-04,2026-02-04 05:37:00
+C00542,Nina,Clark,Nina.Clark542@example.com,+3-467-5273,France,Paris,consumer,07/22/2025,2025-07-23 05:32:00
+C00777,Emma,Smith,Emma.Smith777@example.com,+95-816-9956,usa,Chicago,Corporate,2026-03-31,2026-03-31 22:06:00
+C00532,Leo,Rossi,Leo.Rossi532@example.com,+3-216-8583,SG,Singapore,small_business,2025-04-30,2025-04-30 03:26:00
+C00141,Grace,Dubois,Grace.Dubois141@example.com,+32-151-9700,AU,Brisbane,consumer,2025-01-27,2025-01-27 14:21:00
+C00470,Yuki,Lopez,Yuki.Lopez470@example.com,+37-453-6756,United States,Chicago,small_business,2026-05-01,2026-05-01 07:46:00
+C00536,Ava,Khan,Ava.Khan536@example.com,+69-295-2410,Canada,Vancouver,consumer,2025-11-10,2025-11-10 01:07:00
+C00202,Leo,Wong,Leo.Wong202@example.com,+55-810-3165,U.S.,New York,consumer,2025-12-16,2025-12-17 00:51:00
+C00295,Chloe,Lee,Chloe.Lee295@example.com,+14-310-9810,U.S.,New York,Small Business,2025-10-26,2025-10-26 01:29:00
+C00342,Emma,Garcia,  EMMA.GARCIA342@EXAMPLE.COM ,+42-984-8801,Germany,Hamburg,CONSUMER ,2025-02-06,2025-02-06 05:44:00
+C00731,Ethan,Brown,Ethan.Brown731@example.com,+54-133-1254,JP,Tokyo,small_business,2026-03-10,2026-03-11 03:33:00
+C00720,Ava,Lopez,Ava.Lopez720@example.com,+90-859-8802,US,Seattle,Corporate,2025-04-10,2025-04-10 05:30:00
+C00195,Mia,Rossi,Mia.Rossi195@example.com,+91-399-5740,United Kingdom,Leeds,Small Business,03/24/2025,2025-03-24 05:48:00
+C00169,Chloe,Smith,Chloe.Smith169@example.com,+43-679-2562,aus,Sydney,consumer,2025-01-12,2025-01-13 04:44:00
+C00785,Olivia,Clark,Olivia.Clark785@example.com,+81-784-2576,SG,Singapore,small_business,2026-03-22,2026-03-22 01:23:00
+C00156,Mia,Kim,Mia.Kim156@example.com,+8-243-9255,Singapore,Singapore,small_business,05/26/2025,2025-05-26 19:20:00
+C00617,Ethan,Nguyen,Ethan.Nguyen617@example.com,+99-810-3177,Canada,Toronto,Small Business,2026-08-31,2026-08-31 23:20:00
+C00086,Lena,Dubois,Lena.Dubois86@example.com,+97-533-1842,Germany,Hamburg,CONSUMER ,2025-11-26,2025-11-26 19:32:00
+C00430,Priya,Kim,Priya.Kim430@example.com,+89-284-6132,aus,Sydney,Small Business,2025-09-25,2025-09-25 03:00:00
+C00209,Nina,Garcia,Nina.Garcia209@example.com,+88-758-2083,Germany,Hamburg,Corporate,2025-05-20,2025-05-21 04:15:00
+C00120,Omar,Nguyen,Omar.Nguyen120@example.com,+37-810-9047,usa,New York,consumer,03/14/2025,2025-03-14 15:11:00
+C00771,Nina,Clark,Nina.Clark771@example.com,+88-829-6858,U.S.,Seattle,Corporate,2025-08-13,2025-08-13 14:29:00
+C00220,Kai,Rossi,Kai.Rossi220@example.com,+16-648-6870,usa,Chicago,CONSUMER ,2025-01-18,2025-01-19 04:07:00
+C00360,Noah,Nguyen,Noah.Nguyen360@example.com,+32-683-3931,aus,Brisbane,corporate,2025-08-16,2025-08-16 04:49:00
+C00697,Olivia,Nguyen,Olivia.Nguyen697@example.com,,United States,New York,CONSUMER ,08/06/2026,2026-08-07 06:05:00
+C00056,Lena,Sato,Lena.Sato56@example.com,+19-173-1977,UK,Manchester,corporate,2025-08-25,2025-08-25 19:58:00
+C00389,Zoe,Muller,  ZOE.MULLER389@EXAMPLE.COM ,+47-187-9582,aus,Melbourne,Small Business,2025-01-23,2025-01-23 17:39:00
+C00477,Ava,Muller,Ava.Muller477@example.com,+41-946-5932,Singapore,Singapore,Consumer,2025-10-03,2025-10-03 12:52:00
+C00468,Mia,Garcia,  MIA.GARCIA468@EXAMPLE.COM ,+29-556-6855,AU,Melbourne,Consumer,2025-01-21,2025-01-21 07:37:00
+C00602,Nina,Silva,Nina.Silva602@example.com,+51-165-9757,France,Paris,Corporate,2025-09-15,2025-09-15 19:28:00
+C00266,Noah,Clark,Noah.Clark266@example.com,+27-811-1152,United Kingdom,Manchester,Small Business,2025-01-23,2025-01-23 17:17:00
+C00506,Kai,Schmidt,Kai.Schmidt506@example.com,+41-437-7388,usa,Chicago,consumer,2026-05-30,2026-05-30 06:13:00
+C00469,Nina,Patel,Nina.Patel469@example.com,+12-624-7462,usa,Chicago,CONSUMER ,2025-01-12,2025-01-12 17:03:00
+C00192,Lena,Smith,  LENA.SMITH192@EXAMPLE.COM ,+37-272-8492,sg,Singapore,corporate,2025-02-25,2025-02-25 19:07:00
+C00416,Ava,Wilson,Ava.Wilson416@example.com,+56-835-6640,US,New York,corporate,,2026-03-09 13:54:00
+C00768,Ella,Schmidt,Ella.Schmidt768@example.com,,Australia,Sydney,Small Business,2026-02-15,2026-02-15 19:58:00
+C00383,Ella,Silva,Ella.Silva383@example.com,+61-240-3683,UK,London,Consumer,2025-11-10,2025-11-10 01:59:00
+C00759,Max,Brown,Max.Brown759@example.com,+62-856-6002,aus,Sydney,consumer,2025-01-15,2025-01-15 03:10:00
+C00142,Noah,Garcia,Noah.Garcia142@example.com,+61-588-4267,United States,Seattle,CONSUMER ,2025-08-29,2025-08-30 06:49:00
+C00493,Emma,Brown,  EMMA.BROWN493@EXAMPLE.COM ,+85-667-9837,aus,Melbourne,Corporate,2025-07-18,2025-07-18 06:32:00
+C00633,Ella,Muller,  ELLA.MULLER633@EXAMPLE.COM ,,US,Austin,Corporate,2025-01-13,2025-01-14 01:06:00
+C00088,Olivia,Patel,Olivia.Patel88@example.com,,AU,Brisbane,Small Business,2025-04-06,2025-04-06 05:47:00
+C00609,Fatima,Wilson,Fatima.Wilson609@example.com,,GB,London,Small Business,2025-02-04,2025-02-05 00:29:00
+C00259,Ella,Rossi,Ella.Rossi259@example.com,+16-988-7253,canada ,Vancouver,Corporate,2025-10-19,2025-10-20 04:09:00
+C00671,Sofia,Schmidt,Sofia.Schmidt671@example.com,+63-158-6828,JP,Osaka,CONSUMER ,2025-01-03,2025-01-03 04:00:00
+C00781,Sofia,Lopez,Sofia.Lopez781@example.com,+78-774-3955,United States,Austin,Small Business,2026-04-18,2026-04-18 19:22:00
+C00507,Priya,Clark,Priya.Clark507@example.com,+15-424-9941,U.S.,Chicago,Small Business,2025-09-26,2025-09-26 09:56:00
+C00578,Mia,Kim,Mia.Kim578@example.com,+51-299-6483,US,New York,Small Business,2026-06-30,2026-06-30 23:27:00
+C00286,Ava,Patel,Ava.Patel286@example.com,+8-807-5835,SG,Singapore,CONSUMER ,02/03/2025,2025-02-03 04:39:00
+C00311,Yuki,Silva,Yuki.Silva311@example.com,+93-216-8889,aus,Melbourne,Corporate,2025-01-21,2025-01-21 06:41:00
+C00186,Lucas,Schmidt,Lucas.Schmidt186@example.com,+30-916-7636,usa,Austin,Small Business,2025-02-03,2025-02-03 13:01:00
+C00745,Zoe,Silva,Zoe.Silva745@example.com,+83-531-8130,France,Lyon,consumer,2026-03-21,2026-03-22 02:31:00
+C00436,Ben,Lopez,Ben.Lopez436@example.com,+56-513-2148,canada ,Toronto,Consumer,2025-08-05,2025-08-05 23:52:00
+C00409,Zoe,Wong,Zoe.Wong409@example.com,+86-928-9740,CA,Vancouver,corporate,2025-04-08,2025-04-09 03:51:00
+C00206,Nina,Kim,Nina.Kim206@example.com,+68-112-6916,Germany,Berlin,Corporate,01/20/2025,2025-01-20 19:26:00
+C00458,Olivia,Dubois,Olivia.Dubois458@example.com,+43-344-9841,AU,Brisbane,Corporate,2025-09-05,2025-09-06 01:37:00
+C00087,Leo,Khan,Leo.Khan87@example.com,+98-385-4705,U.S.,New York,corporate,01/18/2025,2025-01-19 03:44:00
+C00539,Arjun,Kim,Arjun.Kim539@example.com,+9-374-7834,Australia,Sydney,Corporate,2025-08-14,2025-08-14 21:22:00
+C00102,Emma,Schmidt,Emma.Schmidt102@example.com,,United States,Austin,consumer,2025-11-26,2025-11-27 01:31:00
+C00300,Liam,Brown,Liam.Brown300@example.com,+83-971-9397,usa,Austin,consumer,2026-01-23,2026-01-24 03:16:00
+C00399,Fatima,Dubois,Fatima.Dubois399@example.com,+93-682-1477,usa,Austin,CONSUMER ,01/01/2025,2025-01-02 06:43:00
+C00241,Ethan,Wong,Ethan.Wong241@example.com,,GB,London,Small Business,2025-02-28,2025-02-28 18:26:00
+C00559,Arjun,Rossi,Arjun.Rossi559@example.com,+93-953-3175,usa,Chicago,small_business,2025-06-25,2025-06-25 15:09:00
+C00214,Grace,Clark,Grace.Clark214@example.com,+10-685-7108,US,New York,consumer,2025-03-09,2025-03-09 17:02:00
+C00002,Aung,Dubois,Aung.Dubois2@example.com,+76-384-1106,usa,Chicago,CONSUMER ,2025-11-10,2025-11-10 07:48:00
+C00105,Sofia,Khan,Sofia.Khan105@example.com,+57-572-5616,Japan,Osaka,consumer,02/15/2025,2025-02-16 02:38:00
+C00656,Mia,Garcia,  MIA.GARCIA656@EXAMPLE.COM ,+97-135-2386,CA,Montreal,CONSUMER ,2025-11-13,2025-11-13 18:10:00
+C00595,Wei,Lopez,Wei.Lopez595@example.com,+18-869-2376,Canada,Vancouver,corporate,2026-07-17,2026-07-17 19:02:00
+C00717,Priya,Martin,Priya.Martin717@example.com,,Germany,Hamburg,Corporate,2025-10-22,2025-10-23 05:43:00
+C00743,Max,Schmidt,Max.Schmidt743@example.com,+24-466-5019,GB,London,Small Business,2025-01-03,2025-01-03 05:49:00
+C00313,Lena,Smith,Lena.Smith313@example.com,+28-559-8723,Japan,Tokyo,consumer,01/12/2026,2026-01-12 20:09:00
+C00699,Ethan,Lee,Ethan.Lee699@example.com,+19-427-3421,Singapore,Singapore,Small Business,2026-05-08,2026-05-08 16:52:00
+C00065,Lucas,Clark,Lucas.Clark65@example.com,+50-779-3492,U.S.,New York,consumer,2026-01-26,2026-01-26 19:21:00
+C00454,Sam,Nguyen,Sam.Nguyen454@example.com,,u.k.,London,consumer,2025-03-05,2025-03-05 08:41:00
+C00244,Leo,Clark,  LEO.CLARK244@EXAMPLE.COM ,+41-844-2097,US,Chicago,corporate,2026-04-03,2026-04-03 11:54:00
+C00362,Ben,Wilson,Ben.Wilson362@example.com,+82-540-6299,deutschland,Berlin,corporate,2026-09-15,2026-09-15 13:49:00
+C00091,Fatima,Brown,Fatima.Brown91@example.com,,United States,Austin,small_business,2025-05-22,2025-05-22 09:18:00
+C00775,Ivy,Smith,Ivy.Smith775@example.com,,SG,Singapore,corporate,2025-10-21,2025-10-21 07:06:00
+C00074,Nina,Brown,  NINA.BROWN74@EXAMPLE.COM ,+19-872-4696,sg,Singapore,small_business,04/21/2025,2025-04-21 12:05:00
+C00683,Grace,Sato,  GRACE.SATO683@EXAMPLE.COM ,+80-451-5939,U.S.,Austin,corporate,2025-06-21,2025-06-21 02:08:00
+C00554,Leo,Garcia,Leo.Garcia554@example.com,+75-297-6919,Australia,Sydney,consumer,2025-08-08,2025-08-09 03:26:00
+C00096,Kai,Lee,Kai.Lee96@example.com,+98-693-8354,United States,Seattle,consumer,2026-02-19,2026-02-19 16:28:00
+C00413,Ava,Rossi,Ava.Rossi413@example.com,+89-341-3835,GB,Leeds,Small Business,2026-08-29,2026-08-29 16:07:00
+C00108,Hiro,Nguyen,Hiro.Nguyen108@example.com,+37-949-8740,jpn,Tokyo,small_business,2025-11-10,2025-11-10 15:39:00
+C00184,Zoe,Schmidt,Zoe.Schmidt184@example.com,+11-218-3321,United States,Seattle,CONSUMER ,2026-09-16,2026-09-16 07:33:00
+C00694,Chloe,Tan,Chloe.Tan694@example.com,+77-113-1153,US,Seattle,small_business,2026-02-16,2026-02-16 07:08:00
+C00598,Ethan,Brown,Ethan.Brown598@example.com,+78-241-9898,Singapore,Singapore,small_business,2026-02-15,2026-02-16 03:22:00
+C00119,Mia,Silva,Mia.Silva119@example.com,+10-687-3255,United States,Austin,Corporate,2025-06-24,2025-09-03 13:58:00
+C00005,Yuki,Sato,Yuki.Sato5@example.com,,aus,Sydney,corporate,2025-12-21,2025-12-21 06:29:00
+C00679,Liam,Tan,Liam.Tan679@example.com,+29-444-7980,u.k.,London,corporate,2025-08-12,2025-08-12 02:19:00
+C00615,Omar,Sato,Omar.Sato615@example.com,+30-318-2734,Canada,Vancouver,consumer,2026-07-16,2026-07-16 21:20:00
+C00019,Mia,Schmidt,Mia.Schmidt19@example.com,+31-513-2964,usa,New York,corporate,2025-02-12,2025-02-12 22:37:00
+C00748,Hiro,Martin,Hiro.Martin748@example.com,+51-405-8447,u.k.,London,small_business,09/02/2025,2025-09-08 05:06:00
+C00326,Nina,Schmidt,Nina.Schmidt326@example.com,+89-553-7178,fra,Lyon,small_business,2026-05-22,2026-05-22 11:49:00
+C00273,Ella,Garcia,Ella.Garcia273@example.com,+9-367-6148,DE,Hamburg,small_business,2025-07-18,2025-07-19 01:47:00
+C00093,Liam,Wilson,Liam.Wilson93@example.com,+15-514-1341,Canada,Toronto,small_business,14-Sep-2025,2025-09-14 15:53:00
+C00155,Ava,Nguyen,Ava.Nguyen155@example.com,+3-346-4376,US,New York,corporate,2025-11-18,2025-11-18 20:43:00
+C00605,Ben,Sato,Ben.Sato605@example.com,+61-262-6084,usa,Chicago,CONSUMER ,2025-02-19,2025-02-19 05:28:00
+C00587,Hiro,Silva,  HIRO.SILVA587@EXAMPLE.COM ,+6-607-4594,US,Austin,Small Business,2025-04-16,2025-04-16 20:13:00
+C00410,Priya,Nguyen,Priya.Nguyen410@example.com,+30-329-3354,United Kingdom,Manchester,Corporate,2025-12-08,2025-12-09 06:42:00
+C00050,Noah,Dubois,Noah.Dubois50@example.com,+36-841-9595,fra,Lyon,Consumer,12/12/2025,2025-12-12 10:14:00
+C00678,Max,Muller,Max.Muller678@example.com,+16-235-7574,US,Seattle,consumer,05/02/2026,2026-05-02 14:01:00
+C00020,Hiro,Patel,Hiro.Patel20@example.com,+86-760-5915,U.S.,Seattle,small_business,02-Jan-2026,2026-01-02 01:29:00
+C00154,Emma,Kim,Emma.Kim154@example.com,+93-657-7948,jpn,Osaka,small_business,2026-02-04,2026-02-04 15:22:00
+C00637,Leo,Sato,Leo.Sato637@example.com,+82-468-1749,United States,Chicago,consumer,2025-11-01,2025-11-01 13:47:00
+C00538,Wei,Khan,Wei.Khan538@example.com,+63-509-8964,aus,Brisbane,Small Business,2025-10-01,2025-10-01 22:57:00
+C00733,Ben,Wilson,  BEN.WILSON733@EXAMPLE.COM ,+65-221-7422,deutschland,Munich,small_business,2025-06-16,2025-06-16 11:13:00
+C00551,Ivy,Garcia,Ivy.Garcia551@example.com,+40-633-6582,deutschland,Berlin,Consumer,2025-08-22,2025-08-23 02:34:00
+C00542,Nina,Clark,Nina.Clark542@example.com,+3-467-5273,France,Paris,CONSUMER ,07/22/2025,2025-09-20 04:39:00
+C00251,Ella,Khan,Ella.Khan251@example.com,+96-950-2480,Canada,Toronto,Corporate,2025-04-27,2025-04-28 04:36:00
+C00363,Ivy,Patel,Ivy.Patel363@example.com,,GB,Manchester,corporate,2025-06-25,2025-06-25 05:56:00
+C00604,Sofia,Schmidt,Sofia.Schmidt604@example.com,+53-500-3572,US,Austin,corporate,2025-01-07,2025-01-08 00:04:00
+C00446,Liam,Brown,Liam.Brown446@example.com,+68-197-6929,usa,Chicago,small_business,2025-01-01,2025-01-01 07:17:00
+C00646,Chloe,Sato,Chloe.Sato646@example.com,+43-256-4450,deutschland,Berlin,Small Business,2025-12-23,2025-12-24 06:55:00
+C00164,Wei,Brown,Wei.Brown164@example.com,+64-663-6530,United States,Chicago,Small Business,2025-04-17,2025-04-17 16:29:00
+C00249,Kai,Schmidt,Kai.Schmidt249@example.com,+40-826-9303,Japan,Tokyo,small_business,04/02/2026,2026-04-03 05:36:00
+C00688,Emma,Patel,Emma.Patel688@example.com,+27-647-2903,JP,Osaka,Small Business,2025-01-06,2025-01-06 12:20:00
+C00160,Ivy,Sato,Ivy.Sato160@example.com,,US,Austin,small_business,2025-05-12,2025-05-13 00:42:00
+C00038,Chen,Rossi,Chen.Rossi38@example.com,+62-106-6763,France,Lyon,small_business,01/02/2025,2025-01-03 03:26:00
+C00359,Chloe,Tan,Chloe.Tan359@example.com,+91-159-5355,GB,Leeds,Consumer,01/25/2026,2026-01-25 03:13:00
+C00108,Hiro,Nguyen,Hiro.Nguyen108@example.com,+37-949-8740,jpn,Tokyo,Consumer,2025-11-10,2025-12-17 07:53:00
+C00392,Arjun,Wong,Arjun.Wong392@example.com,+71-384-4401,GB,London,consumer,2025-01-11,2025-01-11 12:02:00
+C00368,Lucas,Garcia,Lucas.Garcia368@example.com,+77-689-9269,US,Austin,Corporate,2026-01-15,2026-01-15 13:09:00
+C00040,Max,Dubois,Max.Dubois40@example.com,,U.S.,Austin,small_business,2025-05-21,2025-05-21 02:16:00
+C00547,Wei,Kim,Wei.Kim547@example.com,+67-913-6927,US,Chicago,consumer,2025-06-11,2025-06-11 23:51:00
+C00173,Omar,Lopez,Omar.Lopez173@example.com,,United Kingdom,London,Small Business,2025-12-04,2025-12-04 09:09:00
+C00726,Kai,Muller,Kai.Muller726@example.com,+87-690-1235,Canada,Vancouver,Consumer,2025-02-23,2025-02-23 10:32:00
+C00330,Leo,Khan,Leo.Khan330@example.com,,Canada,Vancouver,corporate,2026-02-11,2026-02-12 05:56:00
+C00451,Emma,Nguyen,Emma.Nguyen451@example.com,+38-718-3568,jpn,Tokyo,corporate,29-Jun-2025,2025-06-30 04:14:00
+C00479,Sam,Schmidt,Sam.Schmidt479@example.com,+54-571-2251,JP,Tokyo,Consumer,2025-12-30,2025-12-30 10:44:00
+C00068,Noah,Nguyen,Noah.Nguyen68@example.com,,GB,Manchester,CONSUMER ,2025-12-15,2025-12-15 05:15:00
+C00428,Olivia,Wong,Olivia.Wong428@example.com,+69-339-7222,u.k.,Manchester,CONSUMER ,2025-04-02,2025-04-03 04:27:00
+C00044,Chen,Lopez,Chen.Lopez44@example.com,+32-204-5941,fra,Paris,small_business,,2025-02-17 02:02:00
+C00128,Priya,Clark,Priya.Clark128@example.com,+92-426-6658,Germany,Berlin,small_business,2025-02-19,2025-02-19 18:06:00
+C00242,Lena,Kim,Lena.Kim242@example.com,+69-803-8779,deutschland,Berlin,Corporate,2026-04-19,2026-04-19 13:57:00
+C00797,Hiro,Dubois,Hiro.Dubois797@example.com,+80-597-5583,DE,Berlin,consumer,01/06/2025,2025-01-06 17:14:00
+C00601,Aung,Khan,Aung.Khan601@example.com,+88-870-7608,sg,Singapore,consumer,2026-04-14,2026-05-31 19:40:00
+C00450,Emma,Sato,Emma.Sato450@example.com,+93-298-6875,France,Paris,CONSUMER ,2025-06-27,2025-06-27 23:36:00
+C00059,Hiro,Wilson,Hiro.Wilson59@example.com,+37-778-7561,aus,Sydney,Corporate,2026-05-05,2026-05-05 09:20:00
+C00550,Chloe,Sato,Chloe.Sato550@example.com,+45-931-7627,JP,Osaka,Consumer,2025-10-22,2025-10-22 11:24:00
+C00687,Fatima,Schmidt,Fatima.Schmidt687@example.com,+16-275-4668,US,Austin,CONSUMER ,2026-04-30,2026-04-30 05:56:00
+C00353,Kai,Tan,Kai.Tan353@example.com,+17-599-4812,United States,Chicago,CONSUMER ,11/06/2025,2025-11-28 09:57:00
+C00055,Liam,Muller,Liam.Muller55@example.com,+30-395-5632,U.S.,New York,Small Business,2025-06-24,2025-06-24 09:50:00
+C00638,Liam,Martin,Liam.Martin638@example.com,+90-202-7305,United Kingdom,Leeds,consumer,2026-07-13,2026-07-14 04:33:00
+C00712,Fatima,Nguyen,  FATIMA.NGUYEN712@EXAMPLE.COM ,+62-700-1612,Germany,Berlin,consumer,2026-02-21,2026-02-21 03:56:00
+C00669,Fatima,Silva,Fatima.Silva669@example.com,+98-636-4687,usa,New York,CONSUMER ,06/23/2025,2025-06-23 17:22:00
+C00062,Sam,Nguyen,Sam.Nguyen62@example.com,+92-398-9337,United Kingdom,Manchester,small_business,2025-01-21,2025-01-21 16:15:00
+C00582,Omar,Tan,  OMAR.TAN582@EXAMPLE.COM ,+30-985-1173,U.S.,Chicago,Corporate,2025-05-14,2025-05-15 05:39:00
+C00219,Lena,Tan,Lena.Tan219@example.com,+41-920-7438,United Kingdom,Manchester,Corporate,2026-08-14,2026-08-14 03:12:00
+C00361,Yuki,Wong,  YUKI.WONG361@EXAMPLE.COM ,+71-511-9268,Australia,Brisbane,consumer,2025-06-10,2025-06-10 20:28:00
+C00210,Liam,Clark,  LIAM.CLARK210@EXAMPLE.COM ,+85-858-3877,US,New York,Small Business,2025-10-13,2025-10-13 01:10:00
+C00510,Ava,Muller,Ava.Muller510@example.com,+53-908-1555,France,Paris,small_business,2025-10-27,2025-10-27 16:30:00
+C00137,Kai,Silva,Kai.Silva137@example.com,,FR,Paris,corporate,2026-05-19,2026-05-19 22:30:00
+C00100,Grace,Brown,Grace.Brown100@example.com,,United Kingdom,London,CONSUMER ,2026-02-20,2026-02-20 22:24:00
+C00181,Arjun,Garcia,Arjun.Garcia181@example.com,+49-175-8357,canada ,Vancouver,corporate,2025-03-06,2025-03-06 17:59:00
+C00014,Ella,Wilson,Ella.Wilson14@example.com,+17-840-8744,usa,Chicago,small_business,2025-03-04,2025-03-04 04:06:00
+C00407,Ava,Dubois,  AVA.DUBOIS407@EXAMPLE.COM ,+37-687-5011,UK,London,CONSUMER ,2025-04-11,2025-04-11 11:34:00
+C00412,Zoe,Nguyen,Zoe.Nguyen412@example.com,+52-704-7773,usa,Austin,corporate,2025-11-10,2025-11-10 16:24:00
+C00586,Mia,Clark,Mia.Clark586@example.com,+9-449-4102,U.S.,Chicago,corporate,2026-08-26,2026-08-27 04:37:00
+C00004,Ella,Martin,  ELLA.MARTIN4@EXAMPLE.COM ,+38-181-4814,CA,Vancouver,CONSUMER ,2025-12-24,2025-12-25 03:23:00
+C00518,Leo,Sato,Leo.Sato518@example.com,+13-670-1962,AU,Melbourne,consumer,2025-12-27,2025-12-27 12:38:00
+C00395,Liam,Brown,Liam.Brown395@example.com,+53-637-4438,deutschland,Berlin,corporate,2025-01-22,2025-01-22 19:46:00
+C00614,Wei,Smith,Wei.Smith614@example.com,+29-198-3750,fra,Paris,Consumer,2025-04-20,2025-04-20 04:52:00
+C00264,Ben,Khan,Ben.Khan264@example.com,+52-119-4742,UK,Leeds,consumer,2025-02-13,2025-02-13 01:37:00
+C00440,Aung,Tan,Aung.Tan440@example.com,+28-926-9570,U.S.,Austin,Small Business,2025-04-21,2025-04-22 06:04:00
+C00021,Lena,Nguyen,Lena.Nguyen21@example.com,+9-350-7054,United States,Austin,Corporate,02/22/2025,2025-02-22 23:19:00
+C00445,Zoe,Khan,Zoe.Khan445@example.com,+53-344-3859,aus,Brisbane,Consumer,2025-02-19,2025-02-19 23:31:00
+C00294,Kai,Martin,Kai.Martin294@example.com,+84-297-6248,deutschland,Berlin,Consumer,2025-08-01,2025-08-02 01:34:00
+C00015,Yuki,Clark,  YUKI.CLARK15@EXAMPLE.COM ,+83-200-1993,u.k.,Leeds,CONSUMER ,05/10/2026,2026-05-10 04:15:00
+C00490,Fatima,Patel,  FATIMA.PATEL490@EXAMPLE.COM ,+30-743-3205,US,New York,Small Business,2025-06-27,2025-06-27 03:31:00
+C00373,Sam,Brown,  SAM.BROWN373@EXAMPLE.COM ,+3-439-4424,usa,Austin,corporate,2025-12-15,2025-12-15 09:35:00
+C00249,Kai,Schmidt,Kai.Schmidt249@example.com,+40-826-9303,Japan,Tokyo,small_business,04/02/2026,2026-05-03 03:03:00
+C00415,Mia,Lee,Mia.Lee415@example.com,+1-875-3403,usa,Chicago,corporate,2025-01-27,2025-01-27 20:36:00
+C00716,Arjun,Patel,Arjun.Patel716@example.com,+73-599-1648,Singapore,Singapore,Corporate,2025-06-19,2025-06-19 20:58:00
+C00101,Ivy,Silva,Ivy.Silva101@example.com,+45-417-7421,JP,Tokyo,CONSUMER ,2025-04-18,2025-04-18 21:50:00
+C00514,Lena,Wilson,Lena.Wilson514@example.com,+49-954-4677,SG,Singapore,corporate,2025-02-17,2025-02-17 21:14:00
+C00069,Lena,Muller,Lena.Muller69@example.com,+31-609-3344,usa,Chicago,CONSUMER ,2025-01-11,2025-03-26 06:04:00
+C00135,Sofia,Smith,Sofia.Smith135@example.com,+75-691-4728,canada ,Toronto,corporate,2025-03-16,2025-03-16 17:40:00
+C00329,Ivy,Sato,Ivy.Sato329@example.com,+27-334-4322,DE,Hamburg,CONSUMER ,2025-02-17,2025-02-17 04:07:00
+C00603,Sofia,Lee,Sofia.Lee603@example.com,+78-600-1439,usa,Austin,Consumer,11/30/2025,2025-11-30 13:18:00
+C00738,Chloe,Silva,Chloe.Silva738@example.com,+79-714-9953,JP,Tokyo,corporate,2025-01-21,2025-01-22 06:07:00
+C00053,Emma,Garcia,  EMMA.GARCIA53@EXAMPLE.COM ,+72-882-7818,sg,Singapore,small_business,2026-07-30,2026-07-30 15:58:00
+C00372,Priya,Tan,Priya.Tan372@example.com,+94-973-2405,FR,Paris,consumer,03-Mar-2025,2025-03-04 06:09:00
+C00298,Sofia,Silva,Sofia.Silva298@example.com,+85-131-8765,usa,Austin,consumer,2026-02-12,2026-02-13 02:51:00
+C00126,Lena,Garcia,Lena.Garcia126@example.com,+73-142-1464,US,New York,Small Business,2025-10-22,2025-10-22 09:41:00
+C00452,Ella,Schmidt,Ella.Schmidt452@example.com,+36-114-8014,deutschland,Berlin,consumer,2026-09-14,2026-09-14 19:14:00
+C00463,Fatima,Wilson,Fatima.Wilson463@example.com,+76-781-9686,u.k.,Manchester,CONSUMER ,2025-04-23,2025-04-24 05:50:00
+C00140,Sam,Martin,Sam.Martin140@example.com,+92-180-6674,France,Lyon,Small Business,2026-03-18,2026-03-18 07:52:00
+C00082,Max,Tan,Max.Tan82@example.com,+83-131-1996,Australia,Melbourne,Corporate,2026-06-21,2026-06-21 16:45:00
+C00437,Noah,Rossi,Noah.Rossi437@example.com,+8-747-2485,Germany,Hamburg,small_business,10-Sep-2026,2026-09-10 03:53:00
+C00109,Emma,Dubois,Emma.Dubois109@example.com,+31-408-2996,FR,Paris,Corporate,2025-10-10,2025-10-10 20:29:00
+C00216,Max,Kim,Max.Kim216@example.com,+26-850-9954,UK,London,Consumer,28-Sep-2025,2025-09-28 01:14:00
+C00481,Sofia,Garcia,Sofia.Garcia481@example.com,+15-179-1308,U.S.,Chicago,Consumer,2026-08-30,2026-08-30 02:50:00
+C00753,Chen,Sato,Chen.Sato753@example.com,+66-979-6134,Germany,Hamburg,Corporate,2025-04-22,2025-04-23 04:32:00
+C00779,Leo,Silva,Leo.Silva779@example.com,+93-569-5536,GB,London,CONSUMER ,2026-06-21,2026-06-22 04:32:00
+C00544,Grace,Wong,Grace.Wong544@example.com,+79-724-2669,sg,Singapore,corporate,2026-08-12,2026-08-12 21:07:00
+C00162,Max,Sato,Max.Sato162@example.com,+60-646-6886,United Kingdom,Manchester,CONSUMER ,2025-03-05,2025-03-05 16:29:00
+C00279,Aung,Wilson,Aung.Wilson279@example.com,+48-818-2741,GB,London,Corporate,2025-10-29,2025-10-29 23:47:00
+C00343,Lena,Silva,Lena.Silva343@example.com,+82-754-9745,United Kingdom,Manchester,Corporate,2026-01-29,2026-01-30 02:05:00
+C00097,Nina,Patel,  NINA.PATEL97@EXAMPLE.COM ,+5-158-7041,Canada,Toronto,Small Business,04/28/2025,2025-04-29 04:05:00
+C00579,Grace,Kim,  GRACE.KIM579@EXAMPLE.COM ,+4-591-8077,US,Seattle,small_business,2025-04-16,2025-04-16 04:30:00
+C00272,Nina,Muller,  NINA.MULLER272@EXAMPLE.COM ,+21-206-7816,U.S.,Chicago,consumer,2025-12-17,2025-12-18 01:22:00
+C00426,Ivy,Garcia,Ivy.Garcia426@example.com,+31-596-3962,canada ,Toronto,CONSUMER ,,2025-05-08 05:38:00
+C00207,Leo,Muller,Leo.Muller207@example.com,,SG,Singapore,CONSUMER ,2026-08-04,2026-08-05 06:03:00
+C00695,Lena,Wong,Lena.Wong695@example.com,+70-808-5382,sg,Singapore,Consumer,04/05/2025,2025-04-05 04:34:00
+C00664,Ella,Lopez,  ELLA.LOPEZ664@EXAMPLE.COM ,+20-773-3070,DE,Munich,corporate,2025-01-24,2025-01-24 02:58:00
+C00174,Nina,Garcia,  NINA.GARCIA174@EXAMPLE.COM ,,Australia,Melbourne,CONSUMER ,2025-04-10,2025-04-10 04:08:00
+C00314,Sam,Muller,Sam.Muller314@example.com,+59-710-2127,CA,Vancouver,Corporate,2025-08-02,2025-08-02 01:12:00
+C00380,Ella,Garcia,Ella.Garcia380@example.com,+99-248-3589,United States,New York,corporate,2025-12-24,2025-12-25 00:07:00
+C00318,Ethan,Sato,  ETHAN.SATO318@EXAMPLE.COM ,+67-107-7144,usa,Seattle,Corporate,2026-01-25,2026-01-25 05:27:00
+C00280,Noah,Patel,Noah.Patel280@example.com,+59-944-4122,canada ,Vancouver,Consumer,2025-02-12,2025-02-12 02:59:00
+C00666,Sam,Kim,Sam.Kim666@example.com,+41-965-2476,US,New York,Small Business,2026-05-05,2026-05-05 03:10:00
+C00621,Lucas,Sato,Lucas.Sato621@example.com,+88-812-4644,deutschland,Munich,corporate,2026-06-19,2026-06-19 15:40:00
+C00511,Grace,Wilson,Grace.Wilson511@example.com,+90-367-9295,AU,Melbourne,Corporate,2026-05-22,2026-05-23 03:35:00
+C00048,Ben,Patel,Ben.Patel48@example.com,+53-600-4937,deutschland,Munich,consumer,2025-08-06,2025-10-01 23:15:00
+C00580,Hiro,Tan,Hiro.Tan580@example.com,,jpn,Osaka,small_business,2025-08-08,2025-08-08 15:37:00
+C00488,Priya,Schmidt,  PRIYA.SCHMIDT488@EXAMPLE.COM ,+76-204-3764,CA,Vancouver,consumer,2025-01-13,2025-01-13 20:54:00
+C00292,Ben,Sato,Ben.Sato292@example.com,+80-643-8780,aus,Brisbane,Consumer,2025-04-17,2025-04-17 12:28:00
+C00229,Lena,Wilson,Lena.Wilson229@example.com,,sg,Singapore,corporate,2025-12-18,2025-12-18 19:12:00
+C00095,Fatima,Schmidt,Fatima.Schmidt95@example.com,+83-934-3419,usa,New York,consumer,2026-02-22,2026-02-22 06:38:00
+C00274,Lena,Kim,Lena.Kim274@example.com,+90-733-2560,France,Paris,Corporate,2025-11-26,2025-11-26 22:41:00
+C00639,Nina,Schmidt,  NINA.SCHMIDT639@EXAMPLE.COM ,+71-995-8648,usa,Chicago,Consumer,2025-07-24,2025-07-24 18:15:00
+C00172,Fatima,Martin,Fatima.Martin172@example.com,+99-728-7499,United States,New York,Small Business,2025-06-16,2025-06-16 15:31:00
+C00434,Ethan,Muller,Ethan.Muller434@example.com,+23-760-9061,GB,London,corporate,2025-07-20,2025-07-20 07:39:00
+C00799,Mia,Patel,Mia.Patel799@example.com,,United States,Chicago,Corporate,2025-05-16,2025-05-16 13:24:00
+C00375,Priya,Smith,Priya.Smith375@example.com,+47-985-2767,US,Seattle,small_business,11/19/2025,2025-11-19 13:14:00
+C00569,Yuki,Sato,  YUKI.SATO569@EXAMPLE.COM ,+73-171-5925,CA,Vancouver,Small Business,2025-08-02,2025-08-02 05:46:00
+C00365,Ben,Rossi,Ben.Rossi365@example.com,+73-322-2264,United States,Chicago,consumer,2025-03-12,2025-03-13 05:44:00
+C00008,Lucas,Garcia,  LUCAS.GARCIA8@EXAMPLE.COM ,+81-263-7916,deutschland,Berlin,Corporate,2025-01-14,2025-01-14 15:33:00
+C00148,Ben,Brown,Ben.Brown148@example.com,+29-324-3188,Australia,Sydney,Corporate,2025-11-02,2025-11-02 20:23:00
+C00081,Hiro,Smith,Hiro.Smith81@example.com,+96-165-8802,U.S.,Seattle,corporate,2025-01-06,2025-01-06 15:32:00
+C00502,Kai,Brown,Kai.Brown502@example.com,+82-308-7757,Japan,Osaka,Small Business,2025-05-31,2025-05-31 22:38:00
+C00179,Chen,Wilson,Chen.Wilson179@example.com,+32-433-7161,United States,Chicago,CONSUMER ,2025-12-16,2025-12-16 19:12:00
+C00131,Arjun,Silva,Arjun.Silva131@example.com,+14-541-3194,Japan,Osaka,small_business,2025-11-14,2025-11-14 02:25:00
+C00471,Ivy,Clark,Ivy.Clark471@example.com,+55-846-7786,SG,Singapore,consumer,2025-03-27,2025-03-27 16:55:00
+C00284,Ava,Silva,Ava.Silva284@example.com,+91-765-3913,aus,Brisbane,Small Business,2025-12-09,2025-12-09 23:07:00
+C00431,Fatima,Nguyen,Fatima.Nguyen431@example.com,+5-124-2506,AU,Brisbane,Small Business,04/28/2025,2025-04-28 07:38:00
+C00443,Nina,Sato,Nina.Sato443@example.com,+19-875-7801,SG,Singapore,corporate,2025-09-29,2025-09-29 08:59:00
+C00584,Ivy,Silva,Ivy.Silva584@example.com,,United Kingdom,Leeds,Corporate,2025-03-07,2025-03-07 21:48:00
+C00684,Omar,Patel,Omar.Patel684@example.com,+45-474-8347,jpn,Tokyo,Corporate,2026-02-07,2026-02-07 14:33:00
+C00351,Fatima,Nguyen,Fatima.Nguyen351@example.com,+86-323-2850,usa,Chicago,CONSUMER ,2025-11-02,2025-11-03 02:17:00
+C00072,Max,Martin,Max.Martin72@example.com,+99-775-3240,US,New York,CONSUMER ,2025-02-13,2025-02-13 02:37:00
+C00046,Chloe,Patel,Chloe.Patel46@example.com,+94-706-5397,Canada,Toronto,small_business,02-Jul-2026,2026-07-02 09:56:00
+C00106,Ethan,Tan,Ethan.Tan106@example.com,+67-971-3042,Canada,Toronto,small_business,2026-05-20,2026-05-20 15:57:00
+C00721,Ava,Wilson,Ava.Wilson721@example.com,,Germany,Hamburg,Corporate,2026-09-06,2026-10-15 09:40:00
+C00332,Chen,Muller,Chen.Muller332@example.com,+2-112-4452,u.k.,Leeds,Consumer,2025-01-22,2025-01-22 20:55:00
+C00116,Liam,Clark,Liam.Clark116@example.com,+11-435-5843,Canada,Vancouver,corporate,2026-04-03,2026-04-03 06:44:00
+C00611,Priya,Garcia,Priya.Garcia611@example.com,+78-202-3903,Germany,Berlin,corporate,2025-03-23,2025-03-23 06:04:00
+C00237,Ben,Lopez,Ben.Lopez237@example.com,+44-708-8909,US,Chicago,Small Business,2025-01-10,2025-01-11 05:27:00
+C00397,Lena,Khan,Lena.Khan397@example.com,+79-338-5759,DE,Berlin,Consumer,2025-10-28,2025-10-28 21:50:00
+C00713,Zoe,Kim,Zoe.Kim713@example.com,+21-613-9459,jpn,Osaka,Corporate,2026-03-21,2026-03-21 11:18:00
+C00350,Lucas,Tan,  LUCAS.TAN350@EXAMPLE.COM ,+27-584-7375,United States,Seattle,consumer,2026-01-18,2026-01-18 02:47:00
+C00418,Chen,Lopez,Chen.Lopez418@example.com,+25-668-7301,United Kingdom,Manchester,consumer,2025-08-25,2025-08-26 04:42:00
+C00782,Sam,Lopez,Sam.Lopez782@example.com,+86-208-9182,U.S.,Seattle,small_business,2025-01-03,2025-01-04 01:51:00
+C00522,Kai,Garcia,Kai.Garcia522@example.com,+25-252-1894,DE,Berlin,Consumer,2026-07-05,2026-07-05 06:45:00
+C00508,Emma,Martin,Emma.Martin508@example.com,+78-135-1895,deutschland,Hamburg,consumer,2025-05-07,2025-05-07 13:19:00
+C00766,Aung,Khan,Aung.Khan766@example.com,+38-738-3664,France,Lyon,CONSUMER ,2025-01-30,2025-01-30 10:00:00
+C00071,Lena,Brown,Lena.Brown71@example.com,+36-108-1803,fra,Lyon,small_business,03/30/2025,2025-03-30 10:49:00
+C00626,Aung,Smith,Aung.Smith626@example.com,+54-504-7113,Japan,Osaka,CONSUMER ,2026-01-14,2026-01-14 19:04:00
+C00025,Yuki,Tan,Yuki.Tan25@example.com,+72-995-7658,jpn,Tokyo,consumer,02/21/2025,2025-02-22 02:51:00
+C00427,Emma,Khan,Emma.Khan427@example.com,+93-752-3740,SG,Singapore,Consumer,2025-06-01,2025-06-02 01:52:00
+C00034,Chloe,Rossi,Chloe.Rossi34@example.com,+84-804-1090,US,Chicago,consumer,2025-12-17,2025-12-17 23:33:00
+C00123,Liam,Lee,Liam.Lee123@example.com,+99-519-2208,usa,Seattle,Small Business,2026-09-18,2026-09-18 15:43:00
+C00099,Ben,Wilson,Ben.Wilson99@example.com,,fra,Lyon,Corporate,2025-01-12,2025-01-12 20:10:00
+C00655,Lena,Dubois,  LENA.DUBOIS655@EXAMPLE.COM ,+85-220-3960,aus,Brisbane,consumer,2026-03-06,2026-03-06 15:51:00
+C00546,Wei,Smith,Wei.Smith546@example.com,+11-372-7101,U.S.,Seattle,Small Business,2026-03-22,2026-03-22 05:48:00
+C00257,Sofia,Muller,Sofia.Muller257@example.com,,JP,Osaka,Small Business,05/22/2026,2026-05-23 01:58:00
+C00591,Fatima,Silva,  FATIMA.SILVA591@EXAMPLE.COM ,+17-913-4107,JP,Osaka,Small Business,2026-05-24,2026-05-24 20:27:00
+C00118,Olivia,Smith,Olivia.Smith118@example.com,,US,Austin,small_business,2025-10-09,2025-10-09 12:24:00
+C00163,Ivy,Khan,Ivy.Khan163@example.com,+6-676-4625,sg,Singapore,Consumer,2025-04-12,2025-04-13 06:37:00
+C00765,Lena,Clark,Lena.Clark765@example.com,+90-451-3014,France,Lyon,corporate,21-Mar-2025,2025-03-22 02:22:00
+C00447,Noah,Garcia,Noah.Garcia447@example.com,+86-144-1885,aus,Melbourne,CONSUMER ,2026-08-18,2026-08-18 09:21:00
+C00788,Lucas,Tan,Lucas.Tan788@example.com,+33-499-6863,CA,Toronto,CONSUMER ,2025-04-17,2025-04-17 19:15:00
+C00194,Yuki,Lee,Yuki.Lee194@example.com,+95-702-6744,u.k.,London,corporate,2026-09-12,2026-09-12 07:52:00
+C00714,Ella,Clark,Ella.Clark714@example.com,+79-721-2228,usa,Chicago,Consumer,12/30/2025,2025-12-30 05:49:00
+C00653,Fatima,Kim,Fatima.Kim653@example.com,+96-196-3967,U.S.,Chicago,Small Business,2025-09-14,2025-09-14 10:36:00
+C00144,Grace,Brown,Grace.Brown144@example.com,+43-391-8444,jpn,Osaka,consumer,01/01/2025,2025-01-01 15:17:00
+C00597,Liam,Brown,Liam.Brown597@example.com,+30-200-2942,JP,Osaka,Consumer,2025-08-03,2025-08-03 11:12:00
+C00417,Sofia,Tan,  SOFIA.TAN417@EXAMPLE.COM ,+46-212-5623,GB,London,Corporate,2025-08-28,2025-08-28 13:40:00
+C00727,Noah,Khan,Noah.Khan727@example.com,+70-536-9571,Canada,Toronto,consumer,2025-06-28,2025-06-28 12:11:00
+C00079,Ava,Silva,Ava.Silva79@example.com,+73-310-2124,fra,Paris,corporate,2025-01-06,2025-01-07 04:14:00
+C00115,Noah,Martin,Noah.Martin115@example.com,+44-291-9129,u.k.,Manchester,small_business,2025-05-25,2025-05-26 02:05:00
+C00721,Ava,Wilson,Ava.Wilson721@example.com,,Germany,Munich,Corporate,2026-09-06,2026-09-06 07:55:00
+C00794,Hiro,Clark,  HIRO.CLARK794@EXAMPLE.COM ,,France,Paris,small_business,2025-03-04,2025-03-05 00:15:00
+C00281,Leo,Rossi,Leo.Rossi281@example.com,+65-237-9172,US,New York,corporate,05-Jun-2026,2026-06-06 03:37:00
+C00771,Nina,Clark,Nina.Clark771@example.com,+88-829-6858,U.S.,New York,small_business,2025-08-13,2025-10-10 03:48:00
+C00134,Fatima,Garcia,Fatima.Garcia134@example.com,+95-962-5902,United States,Seattle,Small Business,2025-10-13,2025-11-01 14:37:00
+C00576,Lucas,Schmidt,Lucas.Schmidt576@example.com,,aus,Brisbane,corporate,2025-03-20,2025-03-20 22:35:00
+C00658,Yuki,Silva,  YUKI.SILVA658@EXAMPLE.COM ,+31-137-4081,DE,Munich,small_business,02/21/2025,2025-02-21 05:38:00
+C00240,Arjun,Nguyen,Arjun.Nguyen240@example.com,+12-757-9914,U.S.,Austin,CONSUMER ,05/23/2025,2025-05-23 12:11:00
+C00530,Chloe,Garcia,Chloe.Garcia530@example.com,,France,Lyon,Consumer,08/13/2025,2025-08-13 16:19:00
+C00122,Olivia,Martin,Olivia.Martin122@example.com,+64-126-6912,deutschland,Hamburg,CONSUMER ,2025-01-22,2025-01-22 18:08:00
+C00562,Kai,Khan,Kai.Khan562@example.com,+3-381-4371,DE,Hamburg,small_business,01/02/2025,2025-01-02 15:05:00
+C00593,Ava,Lee,Ava.Lee593@example.com,+50-869-9342,Singapore,Singapore,corporate,2026-03-06,2026-03-06 11:45:00
+C00623,Wei,Muller,Wei.Muller623@example.com,+26-378-8883,CA,Vancouver,Corporate,2025-04-03,2025-04-03 16:28:00
+C00442,Arjun,Silva,Arjun.Silva442@example.com,+95-794-7586,Singapore,Singapore,Small Business,2025-02-25,2025-02-25 05:20:00
+C00227,Lena,Schmidt,  LENA.SCHMIDT227@EXAMPLE.COM ,+4-930-5602,US,Chicago,corporate,2025-03-19,2025-03-19 19:14:00
+C00478,Emma,Schmidt,Emma.Schmidt478@example.com,+21-204-4569,usa,Austin,small_business,2026-02-24,2026-02-25 05:35:00
+C00703,Kai,Garcia,Kai.Garcia703@example.com,+54-348-4452,usa,New York,Small Business,2025-01-29,2025-01-29 23:45:00
+C00075,Aung,Patel,Aung.Patel75@example.com,+75-490-7086,DE,Hamburg,consumer,2025-06-27,2025-06-27 20:56:00
+C00498,Nina,Lee,Nina.Lee498@example.com,,jpn,Osaka,small_business,2025-08-19,2025-08-20 00:05:00
+C00552,Lucas,Brown,  LUCAS.BROWN552@EXAMPLE.COM ,,Australia,Melbourne,Small Business,2026-09-05,2026-09-05 04:03:00
+C00348,Priya,Smith,Priya.Smith348@example.com,+40-904-9165,United States,Chicago,Small Business,2025-01-31,2025-01-31 11:05:00
+C00787,Yuki,Silva,Yuki.Silva787@example.com,+81-485-2161,jpn,Tokyo,consumer,2026-05-01,2026-05-01 10:06:00
+C00607,Sam,Brown,Sam.Brown607@example.com,+23-732-8079,u.k.,Manchester,Small Business,2026-04-04,2026-04-04 19:06:00
+C00405,Noah,Smith,Noah.Smith405@example.com,+43-578-1755,US,Seattle,Consumer,2025-01-05,2025-01-05 10:40:00
+C00439,Ivy,Sato,Ivy.Sato439@example.com,+63-498-2032,United States,Chicago,corporate,15-Feb-2025,2025-02-16 02:28:00
+C00236,Wei,Khan,Wei.Khan236@example.com,+74-766-4695,JP,Osaka,Consumer,2025-04-28,2025-05-12 11:10:00
+C00113,Kai,Wong,Kai.Wong113@example.com,+92-894-8498,FR,Lyon,consumer,2025-07-12,2025-07-12 07:56:00
+C00310,Yuki,Martin,Yuki.Martin310@example.com,+18-550-3713,DE,Berlin,corporate,2025-07-14,2025-07-14 07:09:00
+C00449,Ava,Wilson,Ava.Wilson449@example.com,+53-990-4276,U.S.,Austin,Consumer,2025-01-19,2025-01-19 16:03:00
+C00228,Noah,Kim,Noah.Kim228@example.com,+8-882-4594,canada ,Vancouver,CONSUMER ,17-Mar-2025,2025-03-18 04:11:00
+C00752,Sofia,Lee,Sofia.Lee752@example.com,+27-811-2278,GB,Manchester,Consumer,2026-04-15,2026-04-15 22:13:00
+C00238,Noah,Wilson,Noah.Wilson238@example.com,+94-653-5346,United States,Seattle,consumer,2025-02-13,2025-02-13 13:36:00
+C00324,Kai,Lopez,Kai.Lopez324@example.com,+95-820-2124,GB,Leeds,CONSUMER ,2025-05-22,2025-05-22 18:58:00
+C00239,Arjun,Garcia,  ARJUN.GARCIA239@EXAMPLE.COM ,+81-714-8869,usa,New York,Consumer,2025-01-01,2025-01-01 21:18:00
+C00288,Mia,Smith,Mia.Smith288@example.com,+57-949-4695,sg,Singapore,small_business,2025-02-18,2025-02-19 00:38:00
+C00568,Wei,Dubois,Wei.Dubois568@example.com,+38-768-3742,GB,London,Corporate,2025-01-01,2025-01-01 09:53:00
+C00191,Ella,Martin,Ella.Martin191@example.com,+72-617-9109,France,Lyon,Corporate,2025-07-16,2025-07-16 15:31:00
+C00751,Ben,Clark,Ben.Clark751@example.com,+62-777-9029,Canada,Vancouver,small_business,2025-11-25,2025-11-25 08:05:00
+C00696,Fatima,Clark,  FATIMA.CLARK696@EXAMPLE.COM ,+19-461-5699,usa,Chicago,Small Business,06/24/2026,2026-06-25 03:57:00
+C00719,Chen,Wong,Chen.Wong719@example.com,+60-211-2406,AU,Brisbane,Consumer,04/27/2025,2025-04-28 06:25:00
+C00513,Lucas,Schmidt,Lucas.Schmidt513@example.com,+77-802-7722,Australia,Melbourne,Corporate,02/14/2026,2026-02-14 05:16:00
+C00517,Sofia,Sato,  SOFIA.SATO517@EXAMPLE.COM ,+34-341-8388,UK,London,small_business,2025-05-30,2025-07-15 23:25:00
+C00466,Emma,Martin,Emma.Martin466@example.com,+4-514-9182,UK,Manchester,CONSUMER ,2026-08-25,2026-08-26 00:34:00
+C00661,Max,Kim,  MAX.KIM661@EXAMPLE.COM ,+9-437-2457,United States,Seattle,small_business,2025-01-23,2025-01-24 04:51:00
+C00051,Sofia,Smith,  SOFIA.SMITH51@EXAMPLE.COM ,,Australia,Brisbane,consumer,2025-01-23,2025-01-24 01:31:00
+C00520,Ethan,Muller,Ethan.Muller520@example.com,+41-827-9690,Germany,Berlin,CONSUMER ,2026-07-12,2026-07-12 02:08:00
+C00119,Mia,Silva,Mia.Silva119@example.com,+10-687-3255,United States,Chicago,CONSUMER ,2025-06-24,2025-06-24 08:07:00
+C00531,Emma,Brown,Emma.Brown531@example.com,,JP,Tokyo,corporate,2025-08-10,2025-08-10 14:26:00
+C00414,Priya,Wilson,Priya.Wilson414@example.com,+9-712-2781,deutschland,Hamburg,small_business,04/03/2026,2026-04-03 11:31:00
+C00541,Leo,Martin,Leo.Martin541@example.com,+37-807-2412,sg,Singapore,consumer,2026-03-14,2026-03-14 06:38:00
+C00711,Liam,Brown,Liam.Brown711@example.com,+25-422-7400,United States,Austin,Small Business,2025-05-01,2025-05-01 11:26:00
+C00567,Lena,Nguyen,Lena.Nguyen567@example.com,+53-556-2374,usa,Austin,CONSUMER ,2025-09-01,2025-09-01 06:50:00
+C00496,Zoe,Lee,Zoe.Lee496@example.com,+5-571-7921,jpn,Osaka,Corporate,2025-01-20,2025-04-08 13:20:00
+C00557,Omar,Martin,Omar.Martin557@example.com,+48-685-5744,FR,Paris,Consumer,2025-01-21,2025-01-21 12:19:00
+C00221,Nina,Brown,  NINA.BROWN221@EXAMPLE.COM ,+42-251-2494,jpn,Tokyo,CONSUMER ,2025-12-17,2025-12-17 02:43:00
+C00675,Arjun,Garcia,Arjun.Garcia675@example.com,+95-963-7370,usa,New York,Consumer,2026-02-11,2026-02-11 05:09:00
+C00077,Lucas,Dubois,Lucas.Dubois77@example.com,+70-529-3531,U.S.,New York,small_business,2025-06-26,2025-06-26 14:17:00
+C00770,Hiro,Rossi,Hiro.Rossi770@example.com,+26-408-5997,US,Seattle,corporate,02/14/2026,2026-02-14 15:34:00
+C00647,Ella,Khan,Ella.Khan647@example.com,+21-122-9977,Australia,Melbourne,Corporate,2025-04-01,2025-04-01 12:48:00
+C00033,Kai,Kim,Kai.Kim33@example.com,,AU,Melbourne,corporate,02/27/2025,2025-02-27 03:29:00
+C00574,Sam,Silva,Sam.Silva574@example.com,+47-137-5599,Canada,Montreal,Small Business,2026-03-22,2026-03-22 01:12:00
+C00374,Ivy,Garcia,Ivy.Garcia374@example.com,+68-144-5185,AU,Sydney,CONSUMER ,2025-11-25,2025-11-25 23:39:00
+C00212,Fatima,Lee,Fatima.Lee212@example.com,+66-468-1908,U.S.,Austin,CONSUMER ,2026-08-24,2026-08-25 01:06:00
+C00340,Ella,Smith,Ella.Smith340@example.com,+96-181-4450,usa,Chicago,Consumer,2025-03-03,2025-03-04 06:56:00
+C00573,Yuki,Lopez,Yuki.Lopez573@example.com,,U.S.,Seattle,Small Business,2026-02-14,2026-04-05 07:05:00
+C00501,Priya,Patel,Priya.Patel501@example.com,+56-679-1981,fra,Paris,CONSUMER ,2025-08-17,2025-08-17 08:09:00
+C00676,Aung,Kim,Aung.Kim676@example.com,+2-544-8867,United States,Seattle,Corporate,2026-04-10,2026-04-10 14:15:00
+C00308,Lucas,Lee,Lucas.Lee308@example.com,+47-497-8695,U.S.,New York,Consumer,,2025-03-03 11:06:00
+C00208,Chen,Schmidt,Chen.Schmidt208@example.com,+52-184-9791,usa,Seattle,Consumer,2025-12-30,2025-12-30 17:58:00
+C00600,Nina,Dubois,Nina.Dubois600@example.com,+41-966-4077,Singapore,Singapore,corporate,2026-01-07,2026-01-28 10:47:00
+C00104,Kai,Silva,Kai.Silva104@example.com,+87-836-4891,Singapore,Singapore,small_business,2025-02-05,2025-02-05 15:14:00
+C00026,Wei,Smith,Wei.Smith26@example.com,+86-984-5065,United States,Chicago,consumer,2026-07-06,2026-08-06 03:58:00
+C00798,Omar,Sato,Omar.Sato798@example.com,,usa,Chicago,Small Business,2026-01-09,2026-01-09 04:01:00
+C00146,Fatima,Wilson,Fatima.Wilson146@example.com,+42-354-1111,United States,Chicago,consumer,2025-11-25,2025-11-25 09:21:00
+C00285,Omar,Khan,Omar.Khan285@example.com,+69-392-7920,CA,Montreal,Consumer,2026-07-24,2026-07-24 05:03:00
+C00685,Fatima,Smith,Fatima.Smith685@example.com,+73-162-4116,U.S.,Chicago,Small Business,2025-03-20,2025-03-20 17:04:00
+C00364,Sofia,Kim,Sofia.Kim364@example.com,+36-666-9376,usa,New York,Consumer,2025-04-09,2025-04-09 05:08:00
+C00157,Kai,Wilson,Kai.Wilson157@example.com,+53-407-5508,US,Austin,Small Business,2026-05-22,2026-05-22 18:31:00
+C00031,Omar,Garcia,Omar.Garcia31@example.com,+23-730-5930,U.S.,New York,CONSUMER ,2025-11-22,2025-11-22 14:50:00
+C00792,Chloe,Martin,Chloe.Martin792@example.com,+3-156-1431,UK,Leeds,corporate,04/03/2025,2025-04-03 22:43:00
+C00289,Ivy,Sato,Ivy.Sato289@example.com,+23-852-9418,US,Chicago,Consumer,2025-02-09,2025-02-09 18:16:00
+C00464,Nina,Patel,Nina.Patel464@example.com,+19-461-5659,U.S.,Austin,corporate,05/09/2025,2025-05-09 23:34:00
+C00370,Ava,Khan,Ava.Khan370@example.com,+68-352-4970,GB,Manchester,small_business,2025-09-13,2025-09-13 22:59:00
+C00640,Olivia,Lee,  OLIVIA.LEE640@EXAMPLE.COM ,+42-492-5593,usa,Seattle,Small Business,2026-09-11,2026-09-12 05:42:00
+C00403,Sam,Brown,  SAM.BROWN403@EXAMPLE.COM ,+26-194-8270,US,Chicago,corporate,2025-04-03,2025-04-03 11:59:00
+C00331,Ella,Patel,Ella.Patel331@example.com,+29-868-3101,DE,Hamburg,small_business,2026-09-02,2026-09-02 18:02:00
+C00355,Ella,Dubois,Ella.Dubois355@example.com,+70-475-8439,US,Chicago,Small Business,2025-08-16,2025-08-16 01:39:00
+C00599,Chen,Lopez,  CHEN.LOPEZ599@EXAMPLE.COM ,+98-252-7512,JP,Tokyo,Small Business,2026-02-06,2026-02-06 16:14:00
+C00322,Liam,Silva,Liam.Silva322@example.com,+67-393-1941,usa,Chicago,Corporate,2025-05-16,2025-05-17 04:42:00
+C00026,Wei,Smith,Wei.Smith26@example.com,+86-984-5065,United States,Austin,small_business,2026-07-06,2026-07-06 13:55:00
+C00139,Sofia,Brown,Sofia.Brown139@example.com,+72-914-5480,Australia,Sydney,corporate,2025-12-12,2025-12-12 13:57:00
+C00277,Arjun,Smith,Arjun.Smith277@example.com,,US,Seattle,corporate,2025-06-01,2025-06-01 21:42:00
+C00422,Ivy,Schmidt,Ivy.Schmidt422@example.com,+11-635-2449,FR,Lyon,Small Business,2026-09-02,2026-09-02 22:04:00
+C00631,Aung,Muller,  AUNG.MULLER631@EXAMPLE.COM ,+68-526-5724,sg,Singapore,consumer,2025-01-01,2025-01-01 06:45:00
+C00070,Priya,Martin,Priya.Martin70@example.com,+59-965-5949,FR,Lyon,small_business,2025-04-01,2025-04-01 08:24:00
+C00411,Ella,Wilson,Ella.Wilson411@example.com,+60-966-3798,United Kingdom,Manchester,corporate,2025-01-03,2025-01-03 17:06:00
+C00670,Wei,Khan,  WEI.KHAN670@EXAMPLE.COM ,+32-951-9832,GB,Manchester,CONSUMER ,2025-05-10,2025-05-10 09:13:00
+C00367,Kai,Kim,Kai.Kim367@example.com,+81-491-1886,Singapore,Singapore,CONSUMER ,2026-04-27,2026-04-27 05:20:00
+C00773,Ella,Schmidt,  ELLA.SCHMIDT773@EXAMPLE.COM ,+84-209-6463,GB,Manchester,corporate,2025-01-06,2025-01-06 11:55:00
+C00321,Omar,Silva,Omar.Silva321@example.com,+1-923-2492,AU,Melbourne,corporate,2025-12-25,2025-12-25 03:16:00
+C00200,Wei,Sato,Wei.Sato200@example.com,+36-195-6905,France,Paris,CONSUMER ,2026-06-22,2026-06-22 21:10:00
+C00234,Lena,Tan,Lena.Tan234@example.com,+82-679-2705,U.S.,Austin,CONSUMER ,2025-04-11,2025-04-11 08:22:00
+C00680,Yuki,Patel,Yuki.Patel680@example.com,+24-141-1008,FR,Lyon,consumer,2025-12-29,2025-12-29 09:58:00
+C00504,Nina,Patel,Nina.Patel504@example.com,+63-901-1326,CA,Toronto,CONSUMER ,2025-02-08,2025-02-09 04:04:00
+C00110,Sam,Khan,Sam.Khan110@example.com,+19-398-8032,CA,Montreal,CONSUMER ,2025-01-01,2025-01-01 14:11:00
+C00739,Aung,Dubois,Aung.Dubois739@example.com,+15-322-1483,United States,Austin,consumer,2025-08-03,2025-08-03 23:08:00
+C00500,Omar,Wilson,Omar.Wilson500@example.com,+98-660-3958,US,Austin,corporate,2025-05-26,2025-05-26 22:52:00
+C00076,Hiro,Silva,Hiro.Silva76@example.com,+39-764-7689,US,Austin,Consumer,08-Jan-2025,2025-01-08 10:31:00
+C00784,Max,Smith,Max.Smith784@example.com,+82-687-4272,FR,Lyon,Corporate,2025-04-12,2025-04-12 10:14:00
+C00346,Lucas,Patel,Lucas.Patel346@example.com,+79-926-5454,United States,Seattle,Corporate,2025-10-23,2025-10-23 03:11:00
+C00232,Leo,Lopez,Leo.Lopez232@example.com,+94-547-8982,canada ,Vancouver,consumer,2025-04-20,2025-04-20 18:44:00
+C00592,Lucas,Tan,Lucas.Tan592@example.com,+20-435-5049,SG,Singapore,small_business,2025-09-24,2025-09-24 17:37:00
+C00045,Wei,Martin,  WEI.MARTIN45@EXAMPLE.COM ,+63-208-8102,United States,Chicago,Small Business,2025-11-09,2025-11-09 06:46:00
+C00533,Sofia,Wilson,Sofia.Wilson533@example.com,+34-449-4066,CA,Toronto,Consumer,2025-06-27,2025-06-27 20:16:00
+C00349,Emma,Tan,Emma.Tan349@example.com,+33-936-7251,US,New York,small_business,2025-05-21,2025-05-21 13:49:00
+C00780,Ben,Schmidt,Ben.Schmidt780@example.com,+93-676-6558,u.k.,Leeds,small_business,2025-01-08,2025-01-08 09:50:00
+C00017,Arjun,Khan,  ARJUN.KHAN17@EXAMPLE.COM ,+50-371-8454,United States,Chicago,Small Business,25-May-2025,2025-05-26 02:35:00
+C00252,Ava,Kim,Ava.Kim252@example.com,+3-985-1145,Canada,Toronto,Small Business,2025-12-02,2025-12-03 02:00:00
+C00793,Omar,Khan,Omar.Khan793@example.com,+55-662-3257,US,Chicago,Consumer,02/13/2026,2026-02-14 05:23:00
+C00060,Kai,Lopez,  KAI.LOPEZ60@EXAMPLE.COM ,+60-523-1888,JP,Osaka,corporate,2026-04-05,2026-04-05 21:28:00
+C00225,Olivia,Patel,  OLIVIA.PATEL225@EXAMPLE.COM ,+32-762-5835,U.S.,Chicago,corporate,2026-05-28,2026-05-28 03:17:00
+C00783,Nina,Kim,Nina.Kim783@example.com,+54-165-2014,United States,New York,Consumer,05/26/2026,2026-05-26 03:28:00
+C00042,Kai,Tan,Kai.Tan42@example.com,,SG,Singapore,consumer,2026-07-30,2026-07-30 04:36:00
+C00312,Aung,Kim,Aung.Kim312@example.com,+6-686-3406,US,Austin,CONSUMER ,09/14/2025,2025-09-14 17:25:00
+C00725,Nina,Clark,Nina.Clark725@example.com,+17-749-8361,US,New York,consumer,2026-01-07,2026-01-07 07:26:00
+C00736,Lena,Nguyen,  LENA.NGUYEN736@EXAMPLE.COM ,+34-284-2520,US,Chicago,small_business,2026-07-09,2026-07-10 03:13:00
+C00499,Lena,Nguyen,Lena.Nguyen499@example.com,+55-314-6690,CA,Montreal,small_business,2025-03-20,2025-03-21 02:19:00
+C00672,Ivy,Muller,Ivy.Muller672@example.com,+68-626-3518,u.k.,London,Corporate,2025-01-01,2025-01-02 01:42:00
+C00180,Omar,Muller,Omar.Muller180@example.com,+91-314-8183,Australia,Brisbane,Consumer,08/29/2025,2025-08-30 02:50:00
+C00755,Lena,Nguyen,Lena.Nguyen755@example.com,+59-291-5370,US,Chicago,Small Business,2026-05-22,2026-05-22 12:16:00
+C00643,Lena,Martin,Lena.Martin643@example.com,+40-163-9775,usa,Chicago,Corporate,2025-04-08,2025-04-08 12:51:00
+C00112,Yuki,Lee,Yuki.Lee112@example.com,+95-874-6447,usa,New York,CONSUMER ,2026-01-16,2026-01-17 03:41:00
+C00230,Nina,Khan,  NINA.KHAN230@EXAMPLE.COM ,,deutschland,Berlin,Consumer,2025-02-08,2025-02-08 01:21:00
+C00049,Sofia,Rossi,Sofia.Rossi49@example.com,+71-438-6764,u.k.,Manchester,CONSUMER ,2025-08-31,2025-08-31 04:46:00
+C00644,Nina,Garcia,Nina.Garcia644@example.com,+69-972-8546,Germany,Berlin,small_business,05-Oct-2025,2025-10-06 03:14:00
+C00608,Mia,Kim,Mia.Kim608@example.com,+86-168-4559,Japan,Osaka,small_business,2025-02-02,2025-02-02 12:04:00
+C00143,Lena,Kim,Lena.Kim143@example.com,+23-527-3880,DE,Munich,small_business,2026-01-08,2026-01-09 06:47:00
+C00170,Arjun,Patel,Arjun.Patel170@example.com,+73-773-1539,usa,Seattle,Consumer,10-Jan-2025,2025-01-10 19:09:00
+C00620,Priya,Wilson,Priya.Wilson620@example.com,,U.S.,Seattle,small_business,2025-04-10,2025-04-11 04:46:00
+C00224,Liam,Wilson,  LIAM.WILSON224@EXAMPLE.COM ,+56-941-7471,U.S.,New York,Corporate,2026-07-23,2026-07-23 06:22:00
+C00124,Emma,Dubois,Emma.Dubois124@example.com,+8-951-3034,canada ,Toronto,CONSUMER ,2025-02-10,2025-02-10 11:59:00
+C00489,Noah,Kim,Noah.Kim489@example.com,+75-707-5472,jpn,Osaka,CONSUMER ,2026-01-10,2026-01-10 20:25:00
+C00254,Noah,Smith,Noah.Smith254@example.com,+83-708-5631,Germany,Hamburg,Consumer,2025-11-20,2025-11-20 11:17:00
+C00270,Mia,Brown,Mia.Brown270@example.com,+98-146-1158,UK,Leeds,Small Business,2025-12-01,2025-12-01 12:57:00
+C00253,Max,Brown,Max.Brown253@example.com,+45-570-5128,AU,Melbourne,CONSUMER ,2025-12-28,2025-12-29 03:39:00
+C00176,Sofia,Clark,Sofia.Clark176@example.com,+32-685-9537,UK,Leeds,Corporate,2025-01-13,2025-01-13 09:19:00
+C00435,Grace,Wong,  GRACE.WONG435@EXAMPLE.COM ,+33-895-8305,AU,Melbourne,CONSUMER ,2025-01-17,2025-02-10 23:21:00
+C00063,Emma,Lopez,Emma.Lopez63@example.com,+9-382-7798,United States,Seattle,small_business,2025-10-03,2025-10-04 00:19:00
+C00309,Fatima,Patel,Fatima.Patel309@example.com,+84-487-6985,jpn,Tokyo,corporate,2025-03-15,2025-03-16 06:14:00
+C00543,Lucas,Nguyen,Lucas.Nguyen543@example.com,+99-147-5382,DE,Hamburg,small_business,2025-07-17,2025-07-17 22:06:00
+C00601,Aung,Khan,Aung.Khan601@example.com,+88-870-7608,sg,Singapore,CONSUMER ,2026-04-14,2026-04-14 19:50:00
+C00271,Max,Patel,Max.Patel271@example.com,+52-509-8479,Japan,Osaka,Small Business,01/14/2025,2025-01-15 02:26:00
+C00077,Lucas,Dubois,Lucas.Dubois77@example.com,+70-529-3531,U.S.,Seattle,consumer,2025-06-26,2025-08-26 15:15:00
+C00572,Zoe,Khan,Zoe.Khan572@example.com,+10-651-1507,sg,Singapore,Small Business,2025-08-21,2025-08-22 03:24:00
+C00057,Noah,Wong,Noah.Wong57@example.com,+64-548-2317,aus,Sydney,Small Business,2025-12-20,2026-03-08 19:01:00
+C00404,Ella,Schmidt,Ella.Schmidt404@example.com,,usa,Austin,Small Business,2025-04-15,2025-04-15 13:45:00
+C00215,Liam,Wong,Liam.Wong215@example.com,,Japan,Tokyo,CONSUMER ,2026-02-19,2026-02-19 19:50:00
+C00548,Liam,Lee,Liam.Lee548@example.com,+51-877-1607,usa,New York,Small Business,,2025-05-27 02:42:00
+C00627,Mia,Nguyen,Mia.Nguyen627@example.com,+33-889-6711,u.k.,Leeds,Small Business,2025-09-09,2025-09-09 02:41:00
+C00474,Chloe,Khan,Chloe.Khan474@example.com,+89-760-5009,US,New York,small_business,2025-11-23,2025-11-23 03:38:00
+C00354,Mia,Khan,Mia.Khan354@example.com,+73-291-9906,Australia,Melbourne,Small Business,2025-09-04,2025-09-05 04:53:00
+C00037,Ben,Dubois,Ben.Dubois37@example.com,+28-165-7797,U.S.,Seattle,corporate,2025-01-31,2025-01-31 02:13:00
+C00460,Sam,Nguyen,Sam.Nguyen460@example.com,+58-735-7031,deutschland,Hamburg,small_business,16-Aug-2025,2025-08-17 05:04:00
+C00010,Ethan,Schmidt,  ETHAN.SCHMIDT10@EXAMPLE.COM ,+82-619-4258,SG,Singapore,small_business,2025-07-31,2025-08-01 01:59:00
+C00435,Grace,Wong,  GRACE.WONG435@EXAMPLE.COM ,+33-895-8305,AU,Melbourne,consumer,2025-01-17,2025-01-17 01:59:00
+C00018,Arjun,Garcia,  ARJUN.GARCIA18@EXAMPLE.COM ,+8-865-6138,US,New York,corporate,2025-02-24,2025-02-25 06:54:00
+C00456,Chloe,Wong,Chloe.Wong456@example.com,+89-440-9698,AU,Melbourne,Corporate,2025-01-01,2025-01-01 23:39:00
+C00438,Kai,Brown,  KAI.BROWN438@EXAMPLE.COM ,+25-406-7391,CA,Montreal,Small Business,2025-02-09,2025-02-09 03:56:00
+C00175,Wei,Wong,  WEI.WONG175@EXAMPLE.COM ,,deutschland,Berlin,corporate,2025-08-03,2025-08-03 11:55:00
+C00258,Leo,Wilson,Leo.Wilson258@example.com,+54-907-6428,Canada,Vancouver,corporate,2025-02-26,2025-02-27 04:07:00
+C00316,Max,Dubois,Max.Dubois316@example.com,+67-530-7068,JP,Osaka,consumer,10-Jun-2026,2026-06-10 16:50:00
+C00649,Grace,Brown,  GRACE.BROWN649@EXAMPLE.COM ,+38-248-4436,UK,Leeds,consumer,2025-02-04,2025-02-04 01:23:00
+C00561,Aung,Rossi,Aung.Rossi561@example.com,+83-672-2395,CA,Montreal,corporate,2026-02-18,2026-02-18 02:36:00
+C00302,Hiro,Martin,  HIRO.MARTIN302@EXAMPLE.COM ,+25-425-8960,U.S.,Seattle,corporate,2025-11-15,2025-11-15 23:37:00
+C00121,Priya,Lee,Priya.Lee121@example.com,+91-166-9882,Singapore,Singapore,small_business,2026-08-17,2026-08-17 23:59:00
+C00013,Fatima,Wong,Fatima.Wong13@example.com,+30-702-4608,US,New York,Small Business,2025-02-27,2025-02-27 08:04:00
+C00600,Nina,Dubois,Nina.Dubois600@example.com,+41-966-4077,Singapore,Singapore,consumer,2026-01-07,2026-01-08 04:35:00
+C00641,Emma,Dubois,Emma.Dubois641@example.com,+29-689-2059,canada ,Vancouver,Corporate,07/21/2025,2025-07-22 00:47:00
+C00246,Omar,Martin,Omar.Martin246@example.com,+61-138-3821,Japan,Osaka,consumer,2025-03-16,2025-03-16 22:44:00
+C00648,Liam,Schmidt,Liam.Schmidt648@example.com,+71-503-2594,AU,Melbourne,small_business,2025-03-24,2025-03-25 04:51:00
+C00263,Chen,Schmidt,Chen.Schmidt263@example.com,+38-566-9524,canada ,Montreal,CONSUMER ,2025-02-05,2025-02-05 22:08:00
+C00357,Noah,Schmidt,Noah.Schmidt357@example.com,+5-306-2753,Canada,Toronto,Consumer,2025-01-05,2025-01-05 21:53:00
+C00762,Omar,Patel,Omar.Patel762@example.com,+39-827-6467,aus,Brisbane,small_business,03/11/2025,2025-03-12 03:38:00
+C00606,Chen,Silva,Chen.Silva606@example.com,+59-573-1640,sg,Singapore,CONSUMER ,2025-08-12,2025-08-13 06:29:00
+C00039,Ivy,Dubois,Ivy.Dubois39@example.com,+63-129-7371,Singapore,Singapore,Small Business,2026-06-11,2026-06-11 15:58:00
+C00391,Ivy,Wong,Ivy.Wong391@example.com,+1-737-5146,US,Chicago,Corporate,02/10/2025,2025-02-10 18:51:00
+C00563,Max,Wilson,Max.Wilson563@example.com,,u.k.,London,Corporate,2025-01-05,2025-01-05 17:20:00
+C00333,Omar,Patel,Omar.Patel333@example.com,+64-534-4449,U.S.,Seattle,CONSUMER ,07/07/2025,2025-07-07 09:28:00
+C00290,Lena,Patel,Lena.Patel290@example.com,,United States,New York,small_business,04-Jul-2025,2025-07-04 20:53:00
+C00535,Max,Martin,Max.Martin535@example.com,+12-228-3213,AU,Sydney,Consumer,08/13/2026,2026-08-13 23:12:00
+C00758,Ethan,Kim,Ethan.Kim758@example.com,+29-851-5395,Japan,Tokyo,consumer,2025-12-20,2025-12-20 12:40:00
+C00245,Priya,Smith,Priya.Smith245@example.com,+54-253-3428,sg,Singapore,Consumer,2025-10-21,2025-10-21 04:50:00
+C00083,Liam,Lee,  LIAM.LEE83@EXAMPLE.COM ,+75-661-6327,U.S.,Seattle,Corporate,2025-01-30,2025-01-30 14:06:00
+C00268,Ava,Martin,  AVA.MARTIN268@EXAMPLE.COM ,+27-804-8875,Australia,Sydney,Consumer,2025-03-30,2025-03-30 03:58:00
+C00670,Wei,Khan,  WEI.KHAN670@EXAMPLE.COM ,+32-951-9832,GB,Leeds,corporate,2025-05-10,2025-07-04 07:59:00
+C00275,Sam,Dubois,  SAM.DUBOIS275@EXAMPLE.COM ,+65-969-8688,Japan,Tokyo,Consumer,2025-10-13,2025-10-13 11:15:00
+C00016,Omar,Wong,Omar.Wong16@example.com,+10-553-2604,US,New York,Consumer,02/11/2025,2025-02-12 04:15:00
+C00129,Priya,Nguyen,  PRIYA.NGUYEN129@EXAMPLE.COM ,+50-984-7850,usa,Austin,small_business,2025-03-09,2025-03-09 19:46:00
+C00235,Olivia,Lee,Olivia.Lee235@example.com,+2-371-4435,JP,Tokyo,CONSUMER ,2025-11-26,2025-11-26 04:46:00
+C00734,Aung,Clark,Aung.Clark734@example.com,+70-180-7265,US,Austin,Corporate,2026-02-16,2026-02-17 01:22:00
+C00461,Ben,Wong,Ben.Wong461@example.com,+10-211-3699,United States,New York,Small Business,2025-05-20,2025-05-20 05:55:00
+C00377,Fatima,Brown,Fatima.Brown377@example.com,+46-463-5953,usa,Seattle,small_business,2025-05-21,2025-05-21 09:56:00
+C00159,Priya,Tan,Priya.Tan159@example.com,+32-361-4331,Germany,Hamburg,Consumer,08/17/2026,2026-08-18 04:23:00
+C00255,Ella,Patel,Ella.Patel255@example.com,+20-629-4937,US,Chicago,Small Business,2025-12-29,2025-12-29 05:46:00
+C00512,Priya,Smith,Priya.Smith512@example.com,+83-239-1050,Singapore,Singapore,Small Business,2025-11-04,2025-11-04 19:05:00
+C00757,Ava,Brown,Ava.Brown757@example.com,+67-543-2788,US,Austin,Consumer,2025-02-09,2025-02-09 02:57:00
+C00560,Hiro,Lee,Hiro.Lee560@example.com,+51-447-9863,SG,Singapore,Small Business,2025-11-22,2025-11-22 03:55:00
+C00708,Max,Tan,Max.Tan708@example.com,+10-936-8674,U.S.,Seattle,Small Business,2025-02-11,2025-02-12 03:24:00
+C00565,Zoe,Tan,  ZOE.TAN565@EXAMPLE.COM ,+34-484-2981,US,Austin,consumer,2025-01-16,2025-01-16 19:15:00
+C00420,Wei,Silva,Wei.Silva420@example.com,+46-331-4044,U.S.,New York,corporate,2025-08-01,2025-08-02 00:15:00
+C00457,Nina,Sato,Nina.Sato457@example.com,+8-627-6963,SG,Singapore,Corporate,2025-01-12,2025-01-12 20:02:00
+C00527,Liam,Dubois,Liam.Dubois527@example.com,+99-986-7535,FR,Paris,small_business,2025-05-14,2025-05-14 13:49:00
+C00282,Fatima,Muller,Fatima.Muller282@example.com,+85-714-6273,aus,Melbourne,Corporate,07-Feb-2025,2025-02-08 06:44:00
+C00667,Liam,Brown,Liam.Brown667@example.com,+55-793-9334,deutschland,Berlin,Corporate,2025-07-21,2025-07-21 22:43:00
+C00710,Ava,Silva,Ava.Silva710@example.com,+5-346-5410,US,New York,corporate,,2026-06-22 16:02:00
+C00384,Wei,Kim,Wei.Kim384@example.com,,Singapore,Singapore,Small Business,2026-09-06,2026-09-06 15:56:00
+C00545,Grace,Martin,Grace.Martin545@example.com,+94-991-2626,usa,Seattle,CONSUMER ,03/29/2025,2025-03-29 04:54:00
+C00107,Sam,Clark,Sam.Clark107@example.com,+4-524-1872,U.S.,Seattle,consumer,2026-06-23,2026-06-23 03:23:00
+C00057,Noah,Wong,Noah.Wong57@example.com,+64-548-2317,aus,Sydney,Corporate,2025-12-20,2025-12-20 20:16:00
+C00741,Zoe,Patel,Zoe.Patel741@example.com,+22-913-4372,fra,Lyon,Corporate,01/17/2025,2025-01-17 14:38:00
+C00724,Ben,Silva,Ben.Silva724@example.com,+86-943-6185,US,Austin,Corporate,08-Jan-2026,2026-01-08 16:55:00
+C00718,Chloe,Tan,Chloe.Tan718@example.com,,SG,Singapore,Corporate,2025-03-07,2025-03-07 13:54:00
+C00769,Lucas,Tan,Lucas.Tan769@example.com,+55-508-2607,Germany,Munich,corporate,2025-04-30,2025-04-30 19:27:00
+C00423,Omar,Rossi,Omar.Rossi423@example.com,+61-564-9399,U.S.,Seattle,Corporate,2025-01-06,2025-01-07 02:18:00
+C00429,Mia,Nguyen,Mia.Nguyen429@example.com,+84-978-5466,France,Lyon,CONSUMER ,11/01/2025,2025-11-01 09:41:00
+C00612,Aung,Patel,Aung.Patel612@example.com,,usa,Chicago,Small Business,2025-05-01,2025-05-01 21:51:00
+C00715,Omar,Lee,Omar.Lee715@example.com,+9-386-6952,Germany,Berlin,Consumer,2025-06-27,2025-06-28 01:29:00
+C00337,Yuki,Smith,Yuki.Smith337@example.com,+74-689-9821,UK,Manchester,CONSUMER ,2025-04-28,2025-04-28 17:31:00
+C00028,Chloe,Schmidt,Chloe.Schmidt28@example.com,+15-998-5279,UK,Leeds,CONSUMER ,2026-08-30,2026-08-30 20:27:00
+C00746,Ethan,Clark,Ethan.Clark746@example.com,+31-690-1348,United States,New York,Small Business,2025-06-26,2025-06-26 19:00:00
+C00213,Leo,Nguyen,  LEO.NGUYEN213@EXAMPLE.COM ,+32-147-8729,United States,Chicago,consumer,2025-08-01,2025-08-02 04:02:00
+C00583,Hiro,Smith,Hiro.Smith583@example.com,+77-830-2106,UK,Leeds,consumer,2025-04-16,2025-04-16 09:22:00
+C00742,Sam,Wilson,Sam.Wilson742@example.com,+48-747-2052,Canada,Toronto,Consumer,09-Oct-2025,2025-10-09 09:37:00
+C00795,Liam,Tan,  LIAM.TAN795@EXAMPLE.COM ,+84-350-5790,usa,Chicago,Corporate,2025-02-10,2025-02-10 22:04:00

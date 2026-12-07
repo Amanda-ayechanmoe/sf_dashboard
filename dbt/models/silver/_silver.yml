@@ -1,0 +1,63 @@
+version: 2
+
+models:
+  - name: slv_customers
+    description: Cleaned, de-duplicated customers with standardized country, segment and dates.
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+      - name: email
+        tests: [not_null]
+      - name: country_code
+        tests:
+          - accepted_values:
+              values: ['US', 'GB', 'DE', 'CA', 'AU', 'SG', 'JP', 'FR', 'UNKNOWN']
+      - name: segment
+        tests:
+          - accepted_values:
+              values: ['Consumer', 'Corporate', 'Small Business', 'Unknown']
+
+  - name: slv_products
+    description: Cleaned product catalog with numeric prices and boolean flags.
+    columns:
+      - name: product_id
+        tests: [unique, not_null]
+      - name: list_price
+        tests: [not_null]
+
+  - name: slv_orders
+    description: Latest state of each order (CDC collapsed). Orders without a customer are quarantined.
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: order_ts
+        tests: [not_null]
+      - name: customer_id
+        tests:
+          - relationships:
+              to: ref('slv_customers')
+              field: customer_id
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['placed', 'shipped', 'delivered', 'cancelled', 'returned']
+      - name: channel
+        tests:
+          - accepted_values:
+              values: ['web', 'mobile_app', 'marketplace', 'retail_store']
+
+  - name: slv_order_items
+    description: Valid order lines (quantity > 0) with gross, discount, net and cost amounts.
+    columns:
+      - name: order_item_id
+        tests: [unique, not_null]
+      - name: order_id
+        tests:
+          - relationships:
+              to: ref('slv_orders')
+              field: order_id
+      - name: product_id
+        tests:
+          - relationships:
+              to: ref('slv_products')
+              field: product_id

@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: One row per order. net_revenue excludes cancelled/returned orders and shipping.
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: net_revenue
+        tests: [not_null]
+  - name: fct_order_lines
+    description: One row per valid order line with product and order context.
+    columns:
+      - name: order_item_id
+        tests: [unique, not_null]
+  - name: dim_customers
+    description: Customer dimension with lifetime value and value tier.
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+      - name: value_tier
+        tests:
+          - accepted_values:
+              values: ['VIP', 'Loyal', 'Active', 'Prospect']
+  - name: dim_products
+    description: Product dimension with list margin and lifetime sales.
+    columns:
+      - name: product_id
+        tests: [unique, not_null]
+  - name: agg_daily_sales
+    description: Daily sales by channel, the main dashboard time series.
+  - name: pipeline_layer_stats
+    description: Row counts per layer/model for the pipeline health panel.

@@ -1,0 +1,18 @@
+# Used by BOTH:
+#   * dbt Projects on Snowflake (EXECUTE DBT PROJECT) - auth comes from the Snowflake
+#     session, so account/user/password are ignored there.
+#   * Local dbt Core (`dbt build`) - reads the SNOWFLAKE_* env vars below.
+medallion:
+  target: prod
+  outputs:
+    prod:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT', 'not_needed_in_snowflake') }}"
+      user: "{{ env_var('SNOWFLAKE_USER', 'not_needed_in_snowflake') }}"
+      authenticator: "{{ env_var('SNOWFLAKE_AUTHENTICATOR', 'snowflake') }}"
+      password: "{{ env_var('SNOWFLAKE_PASSWORD', '') }}"
+      role: MEDALLION_ADMIN
+      warehouse: MEDALLION_WH
+      database: MEDALLION_DB
+      schema: PUBLIC
+      threads: 8

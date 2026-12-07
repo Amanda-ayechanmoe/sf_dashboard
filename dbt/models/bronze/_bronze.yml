@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: brz_customers
+    description: Append-only copy of raw CRM customer loads. Values untouched; duplicates retained.
+    columns:
+      - name: _row_hash
+        description: SHA-256 of the raw record, for change detection.
+        tests: [not_null]
+  - name: brz_products
+    description: Append-only copy of raw product catalog loads.
+  - name: brz_orders
+    description: Append-only order header CDC rows (one row per status change).
+  - name: brz_order_items
+    description: Append-only raw order line items.

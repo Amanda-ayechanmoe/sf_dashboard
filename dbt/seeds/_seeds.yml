@@ -1,0 +1,54 @@
+version: 2
+
+# Load every raw column as text - exactly what a landing zone looks like.
+# Typing happens in SILVER, never before.
+seeds:
+  - name: raw_customers
+    description: Raw customer extracts from the CRM (multiple loads, duplicates included).
+    config:
+      column_types:
+        customer_id: varchar
+        first_name: varchar
+        last_name: varchar
+        email: varchar
+        phone: varchar
+        country: varchar
+        city: varchar
+        segment: varchar
+        signup_date: varchar
+        _ingested_at: varchar
+  - name: raw_products
+    description: Raw product catalog export.
+    config:
+      column_types:
+        product_id: varchar
+        product_name: varchar
+        category: varchar
+        brand: varchar
+        unit_price: varchar
+        unit_cost: varchar
+        is_active: varchar
+        _ingested_at: varchar
+  - name: raw_orders
+    description: Raw order header CDC feed (one row per status change).
+    config:
+      column_types:
+        order_id: varchar
+        customer_id: varchar
+        order_ts: varchar
+        status: varchar
+        channel: varchar
+        payment_method: varchar
+        shipping_amount: varchar
+        _ingested_at: varchar
+  - name: raw_order_items
+    description: Raw order line items.
+    config:
+      column_types:
+        order_item_id: varchar
+        order_id: varchar
+        product_id: varchar
+        quantity: varchar
+        unit_price: varchar
+        discount: varchar
+        _ingested_at: varchar

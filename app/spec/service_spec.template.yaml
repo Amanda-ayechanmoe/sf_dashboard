@@ -1,0 +1,26 @@
+# Snowpark Container Services specification for the dashboard.
+# scripts/deploy.sh renders ${IMAGE_TAG} and uploads the result to @MEDALLION_DB.APP.SPECS.
+spec:
+  containers:
+    - name: dashboard
+      image: /medallion_db/app/images/medallion-dashboard:${IMAGE_TAG}
+      env:
+        SNOWFLAKE_WAREHOUSE: MEDALLION_WH
+        APP_DATABASE: MEDALLION_DB
+        GOLD_SCHEMA: GOLD
+        CACHE_TTL_SECONDS: "120"
+        LOG_LEVEL: INFO
+      resources:
+        requests:
+          cpu: 0.5
+          memory: 1G
+        limits:
+          cpu: 1
+          memory: 2G
+      readinessProbe:
+        port: 8080
+        path: /api/health
+  endpoints:
+    - name: ui
+      port: 8080
+      public: true          # Snowflake-authenticated HTTPS URL for browser users

@@ -1,0 +1,40 @@
+name: medallion
+version: "1.0.0"
+config-version: 2
+profile: medallion
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+# ─────────────────────────────────────────────────────────────────────────────
+#  RAW     ← dbt seeds (dummy landing data; in production: COPY INTO / Snowpipe)
+#  BRONZE  ← raw, untouched values + lineage/audit columns
+#  SILVER  ← cleaned, typed, de-duplicated, conformed entities
+#  GOLD    ← business-ready dimensions, facts and aggregates for the web app
+# ─────────────────────────────────────────────────────────────────────────────
+seeds:
+  medallion:
+    +schema: raw
+    +quote_columns: false
+
+models:
+  medallion:
+    bronze:
+      +schema: bronze
+      +materialized: table
+      +tags: ["bronze"]
+    silver:
+      +schema: silver
+      +materialized: table
+      +tags: ["silver"]
+    gold:
+      +schema: gold
+      +materialized: table
+      +tags: ["gold"]
+      # let the dashboard's service role read every gold object dbt (re)creates
+      +grants:
+        select: ["{{ var('app_reader_role', 'MEDALLION_APP_ROLE') }}"]

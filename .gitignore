@@ -1,0 +1,12 @@
+node_modules/
+app/frontend/dist/
+app/static/
+build/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+__pycache__/
+*.pyc
+.env
+.venv/
+.DS_Store
